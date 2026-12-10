@@ -1,0 +1,605 @@
+review_id,app_name,user_name,rating,review_text,review_date,thumbs_up,app_version,reply_text
+rv_00001,DANA,dinda000,5,"Suka banget sama promo DANA, hemat buat cs tiap minggu.",2026-10-17,65,5.8.2,Terima kasih atas masukannya.
+rv_00002,ShopeePay,tono001,4,"Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap!",08/11/2026,288,5.7.0,
+rv_00003,ShopeePay,sari002,5,"Suka banget sama promo ShopeePay, hemat buat akun terkunci tiap minggu.",2026-09-05,105,5.8.4,
+rv_00004,LinkAja,nadia003,2,"LinkAja error terus waktu promo, sudah coba ulang tetap gagal.",14/11/2026,186,5.7.0,
+rv_00005,LinkAja,tono004,1,"Refund LinkAja lama banget, sudah seminggu dana belum kembali.",2026-11-05,153,5.4.9,
+rv_00006,DANA,dinda005,4,"Cashback DANA lumayan banget bulan ini, jadi sering dipakai buat scan qr. #promo",2026-11-14,183,5.2.0,
+rv_00007,DANA,fajar006,3,Ada yang tahu cara ubah PIN DANA? Mau coba voucher besok. #gopay,10/11/2026,297,5.9.8,Terima kasih atas masukannya.
+rv_00008,DANA,arif007,4,"CS DANA responsif, laporan saya soal force close langsung ditindaklanjuti. #fintech",2026-10-25,3,5.9.0,
+rv_00009,LinkAja,tono008,4,"Aplikasi LinkAja makin ringan setelah update, aplikasi jadi lancar.",01/09/2026,170,5.7.5,Terima kasih atas masukannya.
+rv_00010,LinkAja,bagas009,5,"CS LinkAja responsif, laporan saya soal refund langsung ditindaklanjuti.",2026-11-05,301,5.6.4,
+rv_00011,GoPay,tono010,2,"Aplikasi GoPay force close setelah update, otp jadi nggak bisa dipakai.",2026-10-02,50,5.3.2,
+rv_00012,GoPay,arif011,2,"CS GoPay susah dihubungi, keluhan soal aplikasi nggak dijawab.",2026-10-10,341,5.9.6,
+rv_00013,GoPay,maya012,3,"Baru install GoPay, masih coba-coba buat refund. #cashless",31/08/2026,272,5.5.5,Terima kasih atas masukannya.
+rv_00014,DANA,bagas013,5,"Top up DANA cuma butuh beberapa detik, saldo langsung masuk. Mantap! #digitalpayment",13/11/2026,107,5.3.1,
+rv_00015,GoPay,arif014,2,"GoPay error terus waktu customer service, sudah coba ulang tetap gagal.",2026-08-31,133,5.8.9,Terima kasih atas masukannya.
+rv_00016,DANA,yoga015,4,"Top up DANA cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-10-04,405,5.2.9,
+rv_00017,GoPay,hendra016,3,"Promo GoPay menipu, cashback yang dijanjikan nggak masuk.",2026-10-20,120,5.3.9,
+rv_00018,LinkAja,yoga017,5,"LinkAja enak dipakai buat pin, prosesnya cepat dan nggak ada kendala. #cashback #shopeepay",10/10/2026,170,5.9.5,Terima kasih atas masukannya.
+rv_00019,LinkAja,rizky018,5,"Suka banget sama promo LinkAja, hemat buat force close tiap minggu.",2026-09-24,378,5.9.4,
+rv_00020,OVO,fajar019,5,"CS OVO responsif, laporan saya soal dana kembali langsung ditindaklanjuti.",2026-11-04,86,5.9.2,
+rv_00021,DANA,yoga020,1,Saldo DANA kepotong padahal transaksi gagal. Tolong dicek!,07/10/2026,210,5.4.9,Terima kasih atas masukannya.
+rv_00022,OVO,intan021,3,Update OVO versi terbaru ukurannya lumayan besar.,03/11/2026,89,5.1.0,
+rv_00023,ShopeePay,sari022,3,"Baru install ShopeePay, masih coba-coba buat otp. #ovo #cashless",2026-11-08,220,5.4.2,
+rv_00024,DANA,yoga023,1,"Biaya admin DANA naik terus, jadi malas dipakai buat transaksi. #linkaja",2026-09-28,317,5.3.2,
+rv_00025,ShopeePay,arif024,3,Update ShopeePay versi terbaru ukurannya lumayan besar. #cashback,2026-11-12,236,5.8.0,
+rv_00026,DANA,maya025,3,Kenapa notifikasi DANA sering muncul padahal nggak dipakai? #dana,25/09/2026,269,5.6.0,
+rv_00027,DANA,lia026,4,"Aplikasi DANA makin ringan setelah update, versi baru jadi lancar. #digitalpayment #ovo",31/10/2026,101,5.7.1,
+rv_00028,LinkAja,lia027,2,"Promo LinkAja menipu, cashback yang dijanjikan nggak masuk. #cashback",01/10/2026,147,5.2.3,
+rv_00029,ShopeePay,intan028,2,"Akun ShopeePay saya tiba-tiba terkunci, verifikasi biaya transfer berbelit.",2026-10-19,149,5.3.9,Terima kasih atas masukannya.
+rv_00030,DANA,bagas029,3,Saldo DANA kepotong padahal transaksi gagal. Tolong dicek! #cashless #dompetdigital,03/09/2026,357,5.3.0,Terima kasih atas masukannya.
+rv_00031,DANA,tono030,5,"Aplikasi DANA makin ringan setelah update, versi baru jadi lancar. #ewallet #promo",2026-09-21,100,5.9.6,
+rv_00032,ShopeePay,arif031,5,,2026-09-27,214,5.9.9,
+rv_00033,ShopeePay,reza032,1,"Aplikasi ShopeePay force close setelah update, pengembalian dana jadi nggak bisa dipakai. #cashless",2026-09-11,160,5.8.4,
+rv_00034,ShopeePay,putri033,4,"ShopeePay enak dipakai buat customer service, prosesnya cepat dan nggak ada kendala.",2026-10-17,134,5.7.0,
+rv_00035,ShopeePay,lia034,5,"Aplikasi ShopeePay makin ringan setelah update, isi saldo jadi lancar. #cashless #ovo",2026-09-06,333,5.6.6,
+rv_00036,ShopeePay,bagas035,3,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",06/11/2026,355,5.2.8,
+rv_00037,LinkAja,yoga036,4,"LinkAja jadi andalan buat bayar-bayar, transaksi nggak pernah gagal.",31/10/2026,157,5.6.0,
+rv_00038,LinkAja,hendra037,4,"CS LinkAja responsif, laporan saya soal keamanan langsung ditindaklanjuti. #cashless #gopay",14/10/2026,217,5.9.3,
+rv_00039,ShopeePay,arif038,1,"ShopeePay error terus waktu biaya transfer, sudah coba ulang tetap gagal.",2026-09-05,376,5.3.6,
+rv_00040,ShopeePay,sari039,2,"Akun ShopeePay saya tiba-tiba terkunci, verifikasi cs berbelit.",2026-10-18,346,5.1.6,
+rv_00041,OVO,sari040,5,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat otp.",2026-11-11,408,5.6.0,Terima kasih atas masukannya.
+rv_00042,DANA,tono041,3,Kenapa notifikasi DANA sering muncul padahal nggak dipakai?,2026-09-21,39,5.9.6,
+rv_00043,ShopeePay,reza042,4,"Cashback ShopeePay lumayan banget bulan ini, jadi sering dipakai buat checkout.",2026-10-25,7,5.8.3,Terima kasih atas masukannya.
+rv_00044,LinkAja,tono043,2,"Refund LinkAja lama banget, sudah seminggu dana belum kembali.",2026-10-04,104,5.4.7,
+rv_00045,GoPay,reza044,3,"Refund GoPay lama banget, sudah seminggu dana belum kembali. #ewallet #cashless",2026-09-07,120,5.2.3,Terima kasih atas masukannya.
+rv_00046,DANA,nadia045,4,"Keamanan DANA bagus, ada OTP tiap transaksi besar. Aman rasanya. #linkaja #ewallet",2026-10-02,97,5.1.5,
+rv_00047,LinkAja,maya046,4,"Aplikasi LinkAja makin ringan setelah update, dana kembali jadi lancar.",2026-10-27,347,5.2.7,Terima kasih atas masukannya.
+rv_00048,GoPay,yoga047,1,"GoPay error terus waktu akun terkunci, sudah coba ulang tetap gagal. #bayaronline #fintech",2026-10-02,296,5.1.1,
+rv_00049,DANA,intan048,4,"CS DANA responsif, laporan saya soal refund langsung ditindaklanjuti.",15/09/2026,79,5.7.4,
+rv_00050,GoPay,yoga049,2,"GoPay error terus waktu aplikasi, sudah coba ulang tetap gagal.",25/10/2026,84,5.7.8,
+rv_00051,DANA,reza050,2,"DANA error terus waktu layanan pelanggan, sudah coba ulang tetap gagal.",2026-10-27,296,5.6.9,
+rv_00052,ShopeePay,fajar051,5,"ShopeePay enak dipakai buat cs, prosesnya cepat dan nggak ada kendala. #cashback",2026-10-24,200,5.3.0,
+rv_00053,LinkAja,hendra052,4,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-10-21,135,5.5.4,
+rv_00054,LinkAja,maya053,1,Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek!,04/11/2026,382,5.5.2,
+rv_00055,DANA,rizky054,1,"Biaya admin DANA naik terus, jadi malas dipakai buat versi baru.",17/09/2026,93,5.9.4,
+rv_00056,ShopeePay,sari055,1,"Akun ShopeePay saya tiba-tiba terkunci, verifikasi bayar berbelit. #promo #ovo",06/10/2026,113,5.7.4,
+rv_00057,GoPay,hendra056,2,"Aplikasi GoPay force close setelah update, potongan jadi nggak bisa dipakai.",2026-10-11,261,5.9.2,
+rv_00058,LinkAja,fajar057,4,"Suka banget sama promo LinkAja, hemat buat biaya transfer tiap minggu. #ovo #ewallet",16/10/2026,206,5.8.9,Terima kasih atas masukannya.
+rv_00059,LinkAja,arif058,1,"Refund LinkAja lama banget, sudah seminggu dana belum kembali. #linkaja #dana",2026-11-08,309,5.9.6,
+rv_00060,ShopeePay,fajar059,5,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya. #linkaja #digitalpayment",2026-10-21,312,5.3.9,Terima kasih atas masukannya.
+rv_00061,LinkAja,nadia060,5,"LinkAja jadi andalan buat bayar-bayar, app nggak pernah gagal.",2026-09-10,230,5.3.5,Terima kasih atas masukannya.
+rv_00062,ShopeePay,lia061,4,"Aplikasi ShopeePay makin ringan setelah update, pembayaran jadi lancar.",2026-10-13,126,5.2.5,
+rv_00063,LinkAja,reza062,4,"Cashback LinkAja lumayan banget bulan ini, jadi sering dipakai buat force close. #cashless",07/10/2026,357,5.8.6,
+rv_00064,LinkAja,putri063,3,"CS LinkAja susah dihubungi, keluhan soal isi saldo nggak dijawab.",05/11/2026,8,5.4.8,Terima kasih atas masukannya.
+rv_00065,ShopeePay,sari064,3,Info dong promo ShopeePay bulan ini apa saja.,2025-13-45,343,5.7.4,
+rv_00066,OVO,nadia065,5,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat cs. #promo",2026-11-11,218,5.7.9,Terima kasih atas masukannya.
+rv_00067,GoPay,rizky066,5,"GoPay enak dipakai buat respon, prosesnya cepat dan nggak ada kendala.",07/09/2026,43,5.8.5,
+rv_00068,GoPay,rizky067,5,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-10-08,158,5.4.4,
+rv_00069,GoPay,putri068,5,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-10-05,6,5.1.7,
+rv_00070,OVO,lia069,1,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek! #dompetdigital #tipstransaksi,2026-10-27,318,5.2.9,
+rv_00071,ShopeePay,bagas070,2,"CS ShopeePay susah dihubungi, keluhan soal app nggak dijawab. #tipstransaksi",2026-10-10,281,5.1.4,
+rv_00072,GoPay,tono071,3,Update GoPay versi terbaru ukurannya lumayan besar. #cashless,04/10/2026,311,5.2.7,
+rv_00073,LinkAja,bagas072,3,"CS LinkAja susah dihubungi, keluhan soal promo nggak dijawab.",31/08/2026,180,5.7.3,Terima kasih atas masukannya.
+rv_00074,GoPay,maya073,2,Saldo GoPay kepotong padahal transaksi gagal. Tolong dicek! #cashback,18/09/2026,409,5.7.5,
+rv_00075,GoPay,bagas074,1,"Akun GoPay saya tiba-tiba terkunci, verifikasi keamanan berbelit. #cashless #linkaja",06/10/2026,60,5.9.4,Terima kasih atas masukannya.
+rv_00076,OVO,maya075,5,"OVO enak dipakai buat pengembalian dana, prosesnya cepat dan nggak ada kendala.",2026-10-25,374,5.1.3,
+rv_00077,LinkAja,intan076,1,"LinkAja error terus waktu pin, sudah coba ulang tetap gagal.",25/09/2026,357,5.6.1,Terima kasih atas masukannya.
+rv_00078,ShopeePay,rizky077,2,"CS ShopeePay susah dihubungi, keluhan soal respon nggak dijawab.",22/09/2026,97,5.8.4,
+rv_00079,GoPay,reza078,3,"Akun GoPay saya tiba-tiba terkunci, verifikasi checkout berbelit.",24/10/2026,366,5.2.9,
+rv_00080,GoPay,sari079,4,"CS GoPay responsif, laporan saya soal customer service langsung ditindaklanjuti.",27/09/2026,275,5.5.8,
+rv_00081,GoPay,tono080,3,Update GoPay versi terbaru ukurannya lumayan besar. #dompetdigital,2026-10-08,350,5.3.2,
+rv_00082,OVO,hendra081,3,"Aplikasi OVO force close setelah update, biaya admin jadi nggak bisa dipakai. #fintech #dana",2026-10-28,100,5.2.7,Terima kasih atas masukannya.
+rv_00083,DANA,fajar082,3,Info dong promo DANA bulan ini apa saja. #linkaja,2026-09-13,67,5.7.2,
+rv_00084,LinkAja,lia083,5,"LinkAja enak dipakai buat keamanan, prosesnya cepat dan nggak ada kendala. #dompetdigital #cashback",29/10/2026,284,5.8.0,
+rv_00085,ShopeePay,sari084,5,"ShopeePay enak dipakai buat keamanan, prosesnya cepat dan nggak ada kendala. #ovo",2026-09-20,22,5.3.8,Terima kasih atas masukannya.
+rv_00086,GoPay,intan085,3,Info dong promo GoPay bulan ini apa saja.,2026-10-18,60,5.3.0,Terima kasih atas masukannya.
+rv_00087,OVO,nadia086,5,"OVO enak dipakai buat bayar, prosesnya cepat dan nggak ada kendala.",2026-10-20,387,5.6.9,
+rv_00088,LinkAja,maya087,3,,09/11/2026,273,5.7.0,
+rv_00089,ShopeePay,yoga088,3,Kenapa notifikasi ShopeePay sering muncul padahal nggak dipakai? #bayaronline #linkaja,05/10/2026,309,5.5.4,Terima kasih atas masukannya.
+rv_00090,OVO,bagas089,2,"Biaya admin OVO naik terus, jadi malas dipakai buat top up.",2026-10-01,144,5.6.6,Terima kasih atas masukannya.
+rv_00091,OVO,dinda090,4,"OVO jadi andalan buat bayar-bayar, dana kembali nggak pernah gagal.",23/09/2026,415,5.7.1,Terima kasih atas masukannya.
+rv_00092,OVO,sari091,5,"OVO enak dipakai buat respon, prosesnya cepat dan nggak ada kendala. #tipstransaksi",12/11/2026,409,5.2.5,
+rv_00093,GoPay,sari092,3,Kenapa notifikasi GoPay sering muncul padahal nggak dipakai? #promo #bayaronline,2026-09-12,216,5.1.5,
+rv_00094,LinkAja,rizky093,5,"Aplikasi LinkAja makin ringan setelah update, pembayaran jadi lancar. #promo",2026-09-19,363,5.7.4,Terima kasih atas masukannya.
+rv_00095,DANA,nadia094,3,Saldo DANA kepotong padahal transaksi gagal. Tolong dicek!,08/11/2026,63,5.2.8,
+rv_00096,LinkAja,fajar095,3,Harga LinkAja sama aja ya dibanding yang lain?,18/10/2026,63,5.9.3,
+rv_00097,DANA,maya096,1,"Akun DANA saya tiba-tiba terkunci, verifikasi potongan berbelit. #gopay",2026-10-22,355,5.8.7,Terima kasih atas masukannya.
+rv_00098,GoPay,dinda097,3,Kenapa notifikasi GoPay sering muncul padahal nggak dipakai? #ewallet,29/09/2026,111,5.4.2,
+rv_00099,LinkAja,sari098,1,"Refund LinkAja lama banget, sudah seminggu dana belum kembali. #fintech #digitalpayment",2026-09-04,122,5.3.6,Terima kasih atas masukannya.
+rv_00100,ShopeePay,yoga099,3,Kenapa notifikasi ShopeePay sering muncul padahal nggak dipakai? #dana,25/10/2026,173,5.3.0,
+rv_00101,OVO,dinda100,4,"OVO enak dipakai buat scan qr, prosesnya cepat dan nggak ada kendala. #promo",10/10/2026,152,5.8.1,
+rv_00102,LinkAja,fajar101,2,"Akun LinkAja saya tiba-tiba terkunci, verifikasi refund berbelit. #digitalpayment #dompetdigital",02/10/2026,29,5.8.5,
+rv_00103,LinkAja,arif102,2,"CS LinkAja susah dihubungi, keluhan soal topup nggak dijawab. #cashback",14/10/2026,94,5.7.2,Terima kasih atas masukannya.
+rv_00104,ShopeePay,fajar103,3,"CS ShopeePay susah dihubungi, keluhan soal biaya transfer nggak dijawab.",2026-11-10,152,5.8.0,Terima kasih atas masukannya.
+rv_00105,ShopeePay,arif104,1,"ShopeePay error terus waktu bayar, sudah coba ulang tetap gagal. #gopay",2026-09-11,322,5.5.1,Terima kasih atas masukannya.
+rv_00106,GoPay,tono105,1,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",2026-09-20,187,5.9.2,
+rv_00107,ShopeePay,dinda106,1,"ShopeePay error terus waktu dana kembali, sudah coba ulang tetap gagal.",2026-11-13,361,5.7.3,Terima kasih atas masukannya.
+rv_00108,DANA,hendra107,3,Kenapa notifikasi DANA sering muncul padahal nggak dipakai? #fintech #gopay,19/10/2026,111,5.8.9,Terima kasih atas masukannya.
+rv_00109,DANA,fajar108,2,"Promo DANA menipu, cashback yang dijanjikan nggak masuk. #digitalpayment #gopay",19/10/2026,396,5.7.4,
+rv_00110,OVO,yoga109,4,"Keamanan OVO bagus, ada OTP tiap transaksi besar. Aman rasanya. #ewallet",2026-10-03,173,5.4.4,
+rv_00111,GoPay,hendra110,5,"Cashback GoPay lumayan banget bulan ini, jadi sering dipakai buat cancel. #digitalpayment",07/10/2026,326,5.3.5,
+rv_00112,ShopeePay,yoga111,3,Info dong promo ShopeePay bulan ini apa saja.,2026-09-18,332,5.8.0,
+rv_00113,LinkAja,fajar112,4,"LinkAja enak dipakai buat cs, prosesnya cepat dan nggak ada kendala. #cashback",2026-09-02,156,5.8.9,
+rv_00114,DANA,tono113,3,Saldo DANA kepotong padahal transaksi gagal. Tolong dicek!,2026-10-11,198,5.4.8,
+rv_00115,GoPay,arif114,4,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #linkaja",04/11/2026,3,5.2.6,
+rv_00116,DANA,sari115,3,Harga DANA sama aja ya dibanding yang lain?,2026-10-04,252,5.6.1,Terima kasih atas masukannya.
+rv_00117,OVO,lia116,5,"OVO enak dipakai buat respon, prosesnya cepat dan nggak ada kendala. #shopeepay #dana",2026-09-22,67,5.5.0,
+rv_00118,ShopeePay,nadia117,5,"Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #digitalpayment #fintech",2026-09-10,151,5.1.2,Terima kasih atas masukannya.
+rv_00119,OVO,nadia118,5,"Keamanan OVO bagus, ada OTP tiap transaksi besar. Aman rasanya. #digitalpayment",2026-11-09,10,5.4.6,
+rv_00120,LinkAja,maya119,5,"CS LinkAja responsif, laporan saya soal layanan pelanggan langsung ditindaklanjuti.",23/10/2026,170,5.1.8,
+rv_00121,LinkAja,tono120,3,Harga LinkAja sama aja ya dibanding yang lain?,01/09/2026,221,5.2.9,
+rv_00122,ShopeePay,intan121,3,Harga ShopeePay sama aja ya dibanding yang lain?,19/10/2026,138,5.9.0,
+rv_00123,GoPay,rizky122,5,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-09-10,293,5.6.7,
+rv_00124,OVO,maya123,3,Info dong promo OVO bulan ini apa saja.,20/09/2026,315,5.5.4,
+rv_00125,GoPay,dinda124,5,"Cashback GoPay lumayan banget bulan ini, jadi sering dipakai buat aplikasi. #linkaja #cashless",06/10/2026,49,5.8.7,
+rv_00126,LinkAja,fajar125,4,"Suka banget sama promo LinkAja, hemat buat akun terkunci tiap minggu.",2026-11-06,377,5.5.8,Terima kasih atas masukannya.
+rv_00127,OVO,tono126,3,"Refund OVO lama banget, sudah seminggu dana belum kembali.",2026-09-25,141,5.2.9,
+rv_00128,OVO,fajar127,3,"Baru install OVO, masih coba-coba buat app. #cashback #shopeepay",10/10/2026,246,5.5.8,
+rv_00129,ShopeePay,tono128,4,"Cashback ShopeePay lumayan banget bulan ini, jadi sering dipakai buat aplikasi.",28/09/2026,271,5.2.7,
+rv_00130,OVO,rizky129,3,Harga OVO sama aja ya dibanding yang lain?,2026-09-05,215,5.3.3,
+rv_00131,OVO,intan130,4,"OVO enak dipakai buat versi baru, prosesnya cepat dan nggak ada kendala.",2026-09-15,28,5.1.6,
+rv_00132,DANA,putri131,3,"Aplikasi DANA force close setelah update, biaya admin jadi nggak bisa dipakai.",2026-10-04,321,5.8.6,
+rv_00133,DANA,intan132,2,"DANA error terus waktu force close, sudah coba ulang tetap gagal.",10/09/2026,33,5.6.7,
+rv_00134,LinkAja,dinda133,3,"Promo LinkAja menipu, cashback yang dijanjikan nggak masuk. #shopeepay",10/09/2026,268,5.1.2,Terima kasih atas masukannya.
+rv_00135,ShopeePay,sari134,4,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-11-11,377,5.2.8,Terima kasih atas masukannya.
+rv_00136,LinkAja,lia135,3,Kenapa notifikasi LinkAja sering muncul padahal nggak dipakai?,2026-09-10,413,5.1.7,
+rv_00137,ShopeePay,fajar136,5,"Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #promo",2026-08-31,283,5.4.3,
+rv_00138,LinkAja,sari137,2,"Akun LinkAja saya tiba-tiba terkunci, verifikasi pin berbelit.",09/11/2026,235,5.9.9,
+rv_00139,LinkAja,sari138,4,"LinkAja jadi andalan buat bayar-bayar, app nggak pernah gagal. #dana #promo",18/10/2026,174,5.1.5,
+rv_00140,GoPay,bagas139,3,"Akun GoPay saya tiba-tiba terkunci, verifikasi cashback berbelit.",2026-10-10,134,5.1.4,
+rv_00141,LinkAja,tono140,3,Harga LinkAja sama aja ya dibanding yang lain? #cashless #bayaronline,2026-10-16,165,5.1.3,
+rv_00142,ShopeePay,hendra141,1,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",2026-09-01,230,5.8.8,
+rv_00143,OVO,bagas142,3,"aplikasi bagus, tapi
+kenapa ya kadang suka error
+pas mau bayar",2026-09-15,12,5.4.6,Terima kasih atas masukannya.
+rv_00144,ShopeePay,yoga143,5,"CS ShopeePay responsif, laporan saya soal cs langsung ditindaklanjuti.",2026-10-18,338,5.4.1,
+rv_00145,ShopeePay,fajar144,2,"Refund ShopeePay lama banget, sudah seminggu dana belum kembali.",16/10/2026,286,5.4.0,
+rv_00146,GoPay,fajar145,3,Kenapa notifikasi GoPay sering muncul padahal nggak dipakai? #digitalpayment,23/10/2026,377,5.6.1,
+rv_00147,DANA,fajar146,5,"Keamanan DANA bagus, ada OTP tiap transaksi besar. Aman rasanya. #promo #fintech",2026-09-15,90,5.2.5,Terima kasih atas masukannya.
+rv_00148,LinkAja,arif147,2,"Akun LinkAja saya tiba-tiba terkunci, verifikasi voucher berbelit. #ovo",14/11/2026,84,5.2.8,
+rv_00149,ShopeePay,bagas148,3,Ada yang tahu cara ubah PIN ShopeePay? Mau coba isi saldo besok. #digitalpayment #fintech,2026-11-07,418,5.9.3,
+rv_00150,ShopeePay,reza149,3,"Refund ShopeePay lama banget, sudah seminggu dana belum kembali.",24/09/2026,123,5.4.0,Terima kasih atas masukannya.
+rv_00151,ShopeePay,fajar150,1,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",2026-09-04,193,5.8.7,
+rv_00152,ShopeePay,hendra151,4,"Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #cashback #ovo",2026-10-23,16,5.3.2,
+rv_00153,OVO,nadia152,5,"CS OVO responsif, laporan saya soal cs langsung ditindaklanjuti.",2026-10-17,183,5.1.1,
+rv_00154,ShopeePay,tono153,5,"Aplikasi ShopeePay makin ringan setelah update, isi saldo jadi lancar. #dompetdigital #fintech",24/10/2026,179,5.2.7,
+rv_00155,ShopeePay,dinda154,3,Update ShopeePay versi terbaru ukurannya lumayan besar.,2026-10-31,250,5.3.6,
+rv_00156,LinkAja,hendra155,3,Kenapa notifikasi LinkAja sering muncul padahal nggak dipakai? #bayaronline,19/09/2026,134,5.2.4,
+rv_00157,GoPay,dinda156,5,"Cashback GoPay lumayan banget bulan ini, jadi sering dipakai buat force close.",2026-11-06,400,5.5.4,Terima kasih atas masukannya.
+rv_00158,DANA,putri157,5,"CS DANA responsif, laporan saya soal akun terkunci langsung ditindaklanjuti.",2026-10-15,129,5.6.4,
+rv_00159,GoPay,nadia158,5,"CS GoPay responsif, laporan saya soal diskon langsung ditindaklanjuti. #dompetdigital",2026-09-17,301,5.6.3,
+rv_00160,GoPay,maya159,1,"Aplikasi GoPay force close setelah update, cs jadi nggak bisa dipakai. #bayaronline #ovo",10/09/2026,270,5.6.8,
+rv_00161,GoPay,fajar160,5,"CS GoPay responsif, laporan saya soal admin langsung ditindaklanjuti.",06/11/2026,246,5.9.6,
+rv_00162,GoPay,sari161,1,"Biaya admin GoPay naik terus, jadi malas dipakai buat checkout.",2026-09-24,216,5.5.2,
+rv_00163,ShopeePay,bagas162,1,"ShopeePay error terus waktu checkout, sudah coba ulang tetap gagal. #digitalpayment #linkaja",05/11/2026,91,5.4.0,
+rv_00164,GoPay,arif163,5,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-10-04,86,5.5.1,
+rv_00165,OVO,putri164,5,"OVO enak dipakai buat checkout, prosesnya cepat dan nggak ada kendala. #fintech",03/09/2026,205,5.7.3,
+rv_00166,LinkAja,arif165,4,"Cashback LinkAja lumayan banget bulan ini, jadi sering dipakai buat pengembalian dana. #gopay",29/10/2026,24,5.6.6,
+rv_00167,GoPay,intan166,3,Ada yang tahu cara ubah PIN GoPay? Mau coba top up besok.,06/10/2026,51,5.4.3,
+rv_00168,DANA,lia167,3,Ada yang tahu cara ubah PIN DANA? Mau coba cancel besok.,13/10/2026,210,5.5.5,
+rv_00169,DANA,yoga168,5,"Aplikasi DANA makin ringan setelah update, cancel jadi lancar.",23/10/2026,220,5.7.3,
+rv_00170,GoPay,yoga169,5,"GoPay jadi andalan buat bayar-bayar, cashback nggak pernah gagal.",2026-10-10,326,5.6.2,
+rv_00171,OVO,putri170,3,Ada yang tahu cara ubah PIN OVO? Mau coba diskon besok. #ovo,2026-10-03,136,5.8.6,Terima kasih atas masukannya.
+rv_00172,DANA,lia171,5,"Keamanan DANA bagus, ada OTP tiap transaksi besar. Aman rasanya. #fintech",17/10/2026,297,5.6.2,
+rv_00173,ShopeePay,maya172,5,"Suka banget sama promo ShopeePay, hemat buat respon tiap minggu.",2026-09-04,358,5.7.2,Terima kasih atas masukannya.
+rv_00174,LinkAja,putri173,5,"CS LinkAja responsif, laporan saya soal cashback langsung ditindaklanjuti.",31/08/2026,173,5.8.1,
+rv_00175,ShopeePay,maya174,2,"CS ShopeePay susah dihubungi, keluhan soal otp nggak dijawab. #bayaronline",05/09/2026,219,5.4.9,
+rv_00176,GoPay,putri175,4,"GoPay jadi andalan buat bayar-bayar, fraud nggak pernah gagal.",2026-09-06,212,5.2.5,Terima kasih atas masukannya.
+rv_00177,LinkAja,tono176,4,"CS LinkAja responsif, laporan saya soal top up langsung ditindaklanjuti.",14/10/2026,106,5.8.2,
+rv_00178,ShopeePay,rizky177,3,Harga ShopeePay sama aja ya dibanding yang lain?,2026-09-05,284,5.3.6,Terima kasih atas masukannya.
+rv_00179,LinkAja,tono178,5,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap!",31/02/2026,395,5.8.6,
+rv_00180,DANA,intan179,4,"Aplikasi DANA makin ringan setelah update, pengembalian dana jadi lancar. #promo #digitalpayment",2026-10-28,412,5.5.0,
+rv_00181,LinkAja,fajar180,3,Ada yang tahu cara ubah PIN LinkAja? Mau coba cs besok. #cashback #ovo,17/09/2026,231,5.1.6,
+rv_00182,LinkAja,tono181,5,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap! #dompetdigital #ewallet",11/11/2026,367,5.4.9,
+rv_00183,LinkAja,bagas182,5,"CS LinkAja responsif, laporan saya soal transaksi langsung ditindaklanjuti. #promo #dana",2026-10-19,273,5.2.4,
+rv_00184,LinkAja,bagas183,3,"Biaya admin LinkAja naik terus, jadi malas dipakai buat cs.",18/10/2026,278,5.2.1,
+rv_00185,DANA,lia184,4,"Aplikasi DANA makin ringan setelah update, top up jadi lancar.",2026-10-26,213,5.7.1,
+rv_00186,LinkAja,hendra185,3,Info dong promo LinkAja bulan ini apa saja. #ewallet #dompetdigital,2026-09-11,168,5.5.8,
+rv_00187,OVO,hendra186,4,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap! #linkaja #bayaronline",31/08/2026,278,5.7.0,
+rv_00188,ShopeePay,lia187,3,"Biaya admin ShopeePay naik terus, jadi malas dipakai buat top up. #tipstransaksi",2026-10-06,8,5.3.4,Terima kasih atas masukannya.
+rv_00189,GoPay,hendra188,5,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #digitalpayment #bayaronline",2026-10-28,356,5.2.9,
+rv_00190,ShopeePay,tono189,3,"Aplikasi ShopeePay force close setelah update, potongan jadi nggak bisa dipakai.",05/11/2026,40,5.1.7,
+rv_00191,GoPay,dinda190,2,"Aplikasi GoPay force close setelah update, keamanan jadi nggak bisa dipakai. #dompetdigital",08/11/2026,42,5.6.3,
+rv_00192,ShopeePay,arif191,5,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-10-24,387,5.8.4,Terima kasih atas masukannya.
+rv_00193,GoPay,intan192,5,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-09-06,141,5.9.8,Terima kasih atas masukannya.
+rv_00194,DANA,reza193,2,"CS DANA susah dihubungi, keluhan soal akun terkunci nggak dijawab.",2026-11-01,358,5.6.6,
+rv_00195,ShopeePay,fajar194,4,"Aplikasi ShopeePay makin ringan setelah update, update jadi lancar.",2026-11-03,206,5.3.5,
+rv_00196,GoPay,rizky195,3,"Baru install GoPay, masih coba-coba buat respon. #dompetdigital",2026-10-31,419,5.7.8,
+rv_00197,ShopeePay,lia196,4,"ShopeePay jadi andalan buat bayar-bayar, dana kembali nggak pernah gagal.",2026-11-14,210,5.7.8,
+rv_00198,DANA,reza197,4,"Cashback DANA lumayan banget bulan ini, jadi sering dipakai buat isi ulang. #ewallet #promo",2026-10-01,82,5.3.3,
+rv_00199,OVO,intan198,3,"Aplikasi OVO force close setelah update, pengembalian dana jadi nggak bisa dipakai. #dana #gopay",21/10/2026,302,5.5.0,
+rv_00200,GoPay,lia199,4,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #cashback",2026-10-01,396,5.6.3,
+rv_00201,ShopeePay,maya200,2,"Refund ShopeePay lama banget, sudah seminggu dana belum kembali.",08/10/2026,340,5.6.7,
+rv_00202,GoPay,hendra201,4,"GoPay enak dipakai buat admin, prosesnya cepat dan nggak ada kendala.",2026-11-01,364,5.6.3,
+rv_00203,LinkAja,tono202,2,"Biaya admin LinkAja naik terus, jadi malas dipakai buat cashback.",2026-09-15,232,5.5.2,
+rv_00204,OVO,dinda203,5,"CS OVO responsif, laporan saya soal topup langsung ditindaklanjuti.",2026-11-11,237,5.9.9,Terima kasih atas masukannya.
+rv_00205,OVO,fajar204,3,Info dong promo OVO bulan ini apa saja.,2026-10-15,305,5.1.5,Terima kasih atas masukannya.
+rv_00206,LinkAja,arif205,3,Harga LinkAja sama aja ya dibanding yang lain?,2026-09-06,294,5.1.6,
+rv_00207,ShopeePay,rizky206,,"Cashback ShopeePay lumayan banget bulan ini, jadi sering dipakai buat pembayaran.",27/09/2026,198,5.6.6,
+rv_00208,OVO,yoga207,5,"OVO enak dipakai buat potongan, prosesnya cepat dan nggak ada kendala. #ewallet #dana",17/10/2026,35,5.5.9,Terima kasih atas masukannya.
+rv_00209,GoPay,arif208,4,"GoPay enak dipakai buat dana kembali, prosesnya cepat dan nggak ada kendala.",2026-09-24,327,5.7.4,
+rv_00210,ShopeePay,arif209,4,"ShopeePay enak dipakai buat admin, prosesnya cepat dan nggak ada kendala.",2026-10-27,108,5.5.8,
+rv_00211,GoPay,sari210,3,"Refund GoPay lama banget, sudah seminggu dana belum kembali. #gopay #promo",01/11/2026,161,5.8.4,Terima kasih atas masukannya.
+rv_00212,LinkAja,sari211,5,"LinkAja jadi andalan buat bayar-bayar, checkout nggak pernah gagal.",25/10/2026,231,5.1.3,Terima kasih atas masukannya.
+rv_00213,OVO,lia212,2,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek!,2026-10-22,42,5.6.8,Terima kasih atas masukannya.
+rv_00214,OVO,hendra213,4,"OVO enak dipakai buat otp, prosesnya cepat dan nggak ada kendala.",20/09/2026,353,5.2.7,
+rv_00215,ShopeePay,sari214,3,"Refund ShopeePay lama banget, sudah seminggu dana belum kembali. #ovo",2026-10-23,350,5.4.9,
+rv_00216,ShopeePay,dinda215,5,"ShopeePay enak dipakai buat fraud, prosesnya cepat dan nggak ada kendala. #digitalpayment",18/10/2026,300,5.3.8,
+rv_00217,LinkAja,dinda216,4,"LinkAja enak dipakai buat promo, prosesnya cepat dan nggak ada kendala. #dompetdigital",18/10/2026,250,5.8.1,
+rv_00218,GoPay,putri217,5,"Suka banget sama promo GoPay, hemat buat transaksi tiap minggu. #ewallet #digitalpayment",2026-10-10,263,5.6.5,Terima kasih atas masukannya.
+rv_00219,DANA,putri218,1,"Refund DANA lama banget, sudah seminggu dana belum kembali. #tipstransaksi #digitalpayment",2026-10-28,197,5.8.7,Terima kasih atas masukannya.
+rv_00220,LinkAja,tono219,5,"Aplikasi LinkAja makin ringan setelah update, isi saldo jadi lancar. #digitalpayment #promo",2026-10-30,180,5.4.9,
+rv_00221,GoPay,reza220,3,"Baru install GoPay, masih coba-coba buat isi ulang.",07/11/2026,241,5.7.1,
+rv_00222,LinkAja,dinda221,3,Kenapa notifikasi LinkAja sering muncul padahal nggak dipakai? #ovo,07/11/2026,35,5.2.6,
+rv_00223,LinkAja,dinda222,4,"LinkAja jadi andalan buat bayar-bayar, biaya admin nggak pernah gagal.",14/10/2026,350,5.8.1,
+rv_00224,LinkAja,hendra223,3,"Baru install LinkAja, masih coba-coba buat refund.",28/09/2026,254,5.2.1,
+rv_00225,OVO,dinda224,4,"OVO enak dipakai buat customer service, prosesnya cepat dan nggak ada kendala.",2026-10-02,291,5.9.9,Terima kasih atas masukannya.
+rv_00226,OVO,yoga225,4,"Aplikasi OVO makin ringan setelah update, aplikasi jadi lancar. #ovo #linkaja",2026-09-14,365,5.5.1,
+rv_00227,LinkAja,putri226,5,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap!",08/09/2026,50,5.5.0,Terima kasih atas masukannya.
+rv_00228,DANA,bagas227,5,"Cashback DANA lumayan banget bulan ini, jadi sering dipakai buat cancel. #digitalpayment",2026-10-27,161,5.6.3,Terima kasih atas masukannya.
+rv_00229,OVO,bagas228,3,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek!,2026-09-15,270,5.8.8,
+rv_00230,ShopeePay,arif229,4,"Aplikasi ShopeePay makin ringan setelah update, pengembalian dana jadi lancar.",06/10/2026,161,5.1.6,
+rv_00231,LinkAja,tono230,4,"Suka banget sama promo LinkAja, hemat buat pin tiap minggu.",2026-09-22,229,5.7.7,
+rv_00232,OVO,fajar231,1,"CS OVO susah dihubungi, keluhan soal promo nggak dijawab. #digitalpayment #ewallet",02/09/2026,400,5.6.0,
+rv_00233,OVO,yoga232,1,"OVO error terus waktu respon, sudah coba ulang tetap gagal. #dana #cashback",28/09/2026,149,5.1.7,
+rv_00234,OVO,hendra233,4,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat refund.",2026-10-26,290,5.5.5,
+rv_00235,ShopeePay,rizky234,1,"Akun ShopeePay saya tiba-tiba terkunci, verifikasi biaya transfer berbelit. #ovo",09/09/2026,57,5.2.2,Terima kasih atas masukannya.
+rv_00236,OVO,lia235,3,Kenapa notifikasi OVO sering muncul padahal nggak dipakai?,11/10/2026,129,5.9.3,
+rv_00237,OVO,fajar236,2,"Promo OVO menipu, cashback yang dijanjikan nggak masuk. #cashback",2026-11-04,4,5.6.4,
+rv_00238,DANA,dinda237,5,"Suka banget sama promo DANA, hemat buat fraud tiap minggu.",08/11/2026,74,5.5.9,
+rv_00239,GoPay,yoga238,4,"GoPay enak dipakai buat update, prosesnya cepat dan nggak ada kendala. #fintech #ovo",2026-10-01,366,5.1.8,Terima kasih atas masukannya.
+rv_00240,OVO,hendra239,4,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap! #fintech",01/10/2026,260,5.6.1,
+rv_00241,DANA,rizky240,2,"Biaya admin DANA naik terus, jadi malas dipakai buat force close. #dana",05/10/2026,100,5.1.9,
+rv_00242,GoPay,hendra241,3,"Baru install GoPay, masih coba-coba buat fraud. #dana",12/10/2026,311,5.1.2,Terima kasih atas masukannya.
+rv_00243,GoPay,yoga242,2,"CS GoPay susah dihubungi, keluhan soal fraud nggak dijawab.",03/11/2026,199,5.7.8,Terima kasih atas masukannya.
+rv_00244,GoPay,lia243,3,"Baru install GoPay, masih coba-coba buat isi ulang. #bayaronline",23/09/2026,21,5.6.0,
+rv_00245,LinkAja,nadia244,4,"Suka banget sama promo LinkAja, hemat buat update tiap minggu.",01/10/2026,361,5.3.8,
+rv_00246,DANA,maya245,1,"Refund DANA lama banget, sudah seminggu dana belum kembali. #ovo #bayaronline",2026-09-16,246,5.6.8,
+rv_00247,DANA,tono246,4,"DANA jadi andalan buat bayar-bayar, respon nggak pernah gagal.",20/10/2026,263,5.6.3,
+rv_00248,ShopeePay,sari247,2,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",05/10/2026,415,5.1.2,
+rv_00249,LinkAja,arif248,4,"CS LinkAja responsif, laporan saya soal voucher langsung ditindaklanjuti. #digitalpayment #promo",2026-09-03,369,5.1.7,Terima kasih atas masukannya.
+rv_00250,OVO,sari249,1,"Akun OVO saya tiba-tiba terkunci, verifikasi cancel berbelit.",11/09/2026,65,5.8.8,Terima kasih atas masukannya.
+rv_00251,OVO,maya250,4,"OVO jadi andalan buat bayar-bayar, scan qr nggak pernah gagal.",2026-11-08,142,5.3.3,
+rv_00252,DANA,lia251,3,Ada yang tahu cara ubah PIN DANA? Mau coba admin besok. #digitalpayment #cashback,2026-11-02,401,5.7.1,
+rv_00253,LinkAja,intan252,5,"Keamanan LinkAja bagus, ada OTP tiap transaksi besar. Aman rasanya. #ovo #tipstransaksi",08/10/2026,370,5.7.8,Terima kasih atas masukannya.
+rv_00254,OVO,intan253,5,"Suka banget sama promo OVO, hemat buat layanan pelanggan tiap minggu. #ewallet #bayaronline",2026-10-20,102,5.3.2,Terima kasih atas masukannya.
+rv_00255,LinkAja,fajar254,5,"LinkAja enak dipakai buat isi saldo, prosesnya cepat dan nggak ada kendala.",2026-09-14,25,5.2.5,
+rv_00256,LinkAja,rizky255,3,Harga LinkAja sama aja ya dibanding yang lain? #cashless,26/10/2026,258,5.1.2,
+rv_00257,LinkAja,yoga256,3,Harga LinkAja sama aja ya dibanding yang lain?,05/10/2026,365,5.4.5,
+rv_00258,GoPay,hendra257,4,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya.",26/09/2026,363,5.9.6,Terima kasih atas masukannya.
+rv_00259,ShopeePay,fajar258,3,Ada yang tahu cara ubah PIN ShopeePay? Mau coba customer service besok.,2026-10-28,216,5.6.2,Terima kasih atas masukannya.
+rv_00260,OVO,rizky259,2,"Aplikasi OVO force close setelah update, respon jadi nggak bisa dipakai.",29/10/2026,415,5.1.2,
+rv_00261,ShopeePay,tono260,5,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya.",31/08/2026,173,5.5.3,Terima kasih atas masukannya.
+rv_00262,ShopeePay,lia261,3,Update ShopeePay versi terbaru ukurannya lumayan besar.,2026-10-05,335,5.4.6,
+rv_00263,OVO,yoga262,3,Ada yang tahu cara ubah PIN OVO? Mau coba transaksi besok.,31/08/2026,227,5.9.1,Terima kasih atas masukannya.
+rv_00264,DANA,dinda263,3,"CS DANA susah dihubungi, keluhan soal bayar nggak dijawab. #dompetdigital #gopay",2026-11-08,25,5.5.3,
+rv_00265,ShopeePay,fajar264,4,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya. #shopeepay",2026-10-28,266,5.2.5,Terima kasih atas masukannya.
+rv_00266,LinkAja,lia265,3,Harga LinkAja sama aja ya dibanding yang lain?,17/10/2026,45,5.1.5,
+rv_00267,OVO,bagas266,3,"Baru install OVO, masih coba-coba buat aplikasi.",2026-09-18,71,5.2.8,
+rv_00268,GoPay,putri267,2,"CS GoPay susah dihubungi, keluhan soal customer service nggak dijawab.",2026-11-11,207,5.8.6,
+rv_00269,GoPay,yoga268,4,"Cashback GoPay lumayan banget bulan ini, jadi sering dipakai buat biaya transfer.",15/10/2026,340,5.6.0,
+rv_00270,ShopeePay,yoga269,3,Update ShopeePay versi terbaru ukurannya lumayan besar.,20/09/2026,353,5.9.0,
+rv_00271,OVO,reza270,5,"Keamanan OVO bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-10-22,308,5.9.9,
+rv_00272,DANA,intan271,2,"Biaya admin DANA naik terus, jadi malas dipakai buat update. #linkaja #dana",26/10/2026,253,5.7.4,
+rv_00273,OVO,tono272,5,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap!",19/09/2026,198,5.6.7,
+rv_00274,OVO,putri273,1,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek!,2026-09-07,331,5.2.4,
+rv_00275,GoPay,reza274,2,"GoPay error terus waktu pembayaran, sudah coba ulang tetap gagal.",2026-10-11,92,5.9.7,
+rv_00276,ShopeePay,putri275,3,Kenapa notifikasi ShopeePay sering muncul padahal nggak dipakai? #tipstransaksi,20/10/2026,374,5.3.5,
+rv_00277,GoPay,arif276,2,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",01/10/2026,82,5.4.3,
+rv_00278,OVO,hendra277,4,"OVO enak dipakai buat top up, prosesnya cepat dan nggak ada kendala. #bayaronline #promo",2026-10-12,197,5.7.2,
+rv_00279,LinkAja,tono278,5,"Aplikasi LinkAja makin ringan setelah update, potongan jadi lancar.",2026-11-03,141,5.5.6,Terima kasih atas masukannya.
+rv_00280,LinkAja,sari279,2,"Akun LinkAja saya tiba-tiba terkunci, verifikasi diskon berbelit. #shopeepay #dana",07/10/2026,112,5.5.5,Terima kasih atas masukannya.
+rv_00281,DANA,maya280,3,Info dong promo DANA bulan ini apa saja.,10/09/2026,137,5.9.3,Terima kasih atas masukannya.
+rv_00282,LinkAja,fajar281,2,"Promo LinkAja menipu, cashback yang dijanjikan nggak masuk.",18/10/2026,153,5.9.5,
+rv_00283,GoPay,lia282,5,"GoPay jadi andalan buat bayar-bayar, biaya transfer nggak pernah gagal. #promo #ewallet",04/09/2026,332,5.5.4,
+rv_00284,ShopeePay,fajar283,4,"Aplikasi ShopeePay makin ringan setelah update, promo jadi lancar. #gopay",2026-10-23,237,5.3.0,
+rv_00285,OVO,maya284,3,Info dong promo OVO bulan ini apa saja.,18/09/2026,250,5.3.9,
+rv_00286,DANA,arif285,1,"DANA error terus waktu bayar, sudah coba ulang tetap gagal. #gopay",30/09/2026,352,5.1.4,Terima kasih atas masukannya.
+rv_00287,GoPay,reza286,5,"Suka banget sama promo GoPay, hemat buat refund tiap minggu. #ewallet",2026-10-12,344,5.4.3,Terima kasih atas masukannya.
+rv_00288,LinkAja,lia287,5,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap! #bayaronline",11/11/2026,85,5.7.5,
+rv_00289,ShopeePay,nadia288,1,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",2026-11-08,114,5.9.3,
+rv_00290,DANA,putri289,4,"Top up DANA cuma butuh beberapa detik, saldo langsung masuk. Mantap! #cashless #tipstransaksi",16/10/2026,244,5.5.5,Terima kasih atas masukannya.
+rv_00291,DANA,nadia290,2,"Promo DANA menipu, cashback yang dijanjikan nggak masuk. #shopeepay",17/09/2026,128,5.7.1,Terima kasih atas masukannya.
+rv_00292,OVO,arif291,3,Harga OVO sama aja ya dibanding yang lain?,2026-10-13,385,5.7.0,
+rv_00293,LinkAja,intan292,4,"LinkAja enak dipakai buat isi ulang, prosesnya cepat dan nggak ada kendala.",02/09/2026,220,5.4.0,Terima kasih atas masukannya.
+rv_00294,OVO,maya293,5,"OVO jadi andalan buat bayar-bayar, promo nggak pernah gagal.",2026-11-10,315,5.9.2,Terima kasih atas masukannya.
+rv_00295,OVO,yoga294,4,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-10-16,284,5.9.0,
+rv_00296,DANA,arif295,2,"DANA error terus waktu isi saldo, sudah coba ulang tetap gagal. #ovo",2026-11-09,283,5.3.3,
+rv_00297,DANA,rizky296,4,"Suka banget sama promo DANA, hemat buat cancel tiap minggu. #ewallet #linkaja",03/10/2026,383,5.5.4,
+rv_00298,GoPay,reza297,4,"Suka banget sama promo GoPay, hemat buat update tiap minggu. #cashless",2026-09-14,328,5.2.5,
+rv_00299,OVO,arif298,1,"Promo OVO menipu, cashback yang dijanjikan nggak masuk.",18/09/2026,260,5.2.6,
+rv_00300,LinkAja,intan299,3,"Akun LinkAja saya tiba-tiba terkunci, verifikasi top up berbelit. #ewallet",05/09/2026,38,5.6.7,
+rv_00301,ShopeePay,maya300,5,"ShopeePay enak dipakai buat akun terkunci, prosesnya cepat dan nggak ada kendala. #dana #cashless",2026-10-01,316,5.2.5,Terima kasih atas masukannya.
+rv_00302,GoPay,fajar301,4,"GoPay enak dipakai buat layanan pelanggan, prosesnya cepat dan nggak ada kendala.",2026-10-29,380,5.9.3,
+rv_00303,LinkAja,nadia302,1,"Aplikasi LinkAja force close setelah update, bayar jadi nggak bisa dipakai.",2026-10-05,389,5.7.0,
+rv_00304,GoPay,arif303,1,"CS GoPay susah dihubungi, keluhan soal cs nggak dijawab. #bayaronline #gopay",2026-09-07,122,5.7.8,
+rv_00305,GoPay,bagas304,3,Kenapa notifikasi GoPay sering muncul padahal nggak dipakai? #dompetdigital,02/11/2026,192,5.1.1,
+rv_00306,OVO,putri305,4,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat refund. #ewallet",2026-10-20,385,5.7.8,
+rv_00307,ShopeePay,intan306,3,Update ShopeePay versi terbaru ukurannya lumayan besar.,2026-10-14,6,5.8.8,
+rv_00308,DANA,hendra307,1,"DANA error terus waktu biaya transfer, sudah coba ulang tetap gagal. #ewallet #dompetdigital",2026-11-08,4,5.8.1,
+rv_00309,DANA,putri308,3,Saldo DANA kepotong padahal transaksi gagal. Tolong dicek! #dana,28/09/2026,399,5.2.9,
+rv_00310,DANA,fajar309,3,"Baru install DANA, masih coba-coba buat voucher.",25/09/2026,58,5.3.7,
+rv_00311,GoPay,sari310,5,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap!",21/09/2026,205,5.2.2,Terima kasih atas masukannya.
+rv_00312,ShopeePay,yoga311,,Harga ShopeePay sama aja ya dibanding yang lain? #dana,2026-09-06,244,5.5.0,
+rv_00313,OVO,rizky312,2,"Biaya admin OVO naik terus, jadi malas dipakai buat update. #ovo #ewallet",2026-10-19,151,5.2.1,Terima kasih atas masukannya.
+rv_00314,ShopeePay,maya313,4,"Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #shopeepay #promo",2026-09-25,215,5.4.6,
+rv_00315,GoPay,yoga314,5,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya.",18/10/2026,399,5.4.0,
+rv_00316,LinkAja,maya315,2,"CS LinkAja susah dihubungi, keluhan soal versi baru nggak dijawab. #cashback",2026-09-02,74,5.2.2,
+rv_00317,GoPay,nadia316,3,"Aplikasi GoPay force close setelah update, pin jadi nggak bisa dipakai. #cashless #ovo",02/11/2026,87,5.3.8,
+rv_00318,ShopeePay,maya317,5,"Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #bayaronline #cashless",2026-09-18,404,5.9.4,Terima kasih atas masukannya.
+rv_00319,ShopeePay,lia318,1,"ShopeePay error terus waktu respon, sudah coba ulang tetap gagal. #dompetdigital",31/10/2026,209,5.6.6,
+rv_00320,GoPay,arif319,4,"GoPay jadi andalan buat bayar-bayar, top up nggak pernah gagal. #ovo #promo",2026-10-20,305,5.8.5,Terima kasih atas masukannya.
+rv_00321,ShopeePay,putri320,4,"Aplikasi ShopeePay makin ringan setelah update, cancel jadi lancar.",2026-09-04,293,5.4.8,Terima kasih atas masukannya.
+rv_00322,LinkAja,fajar321,1,"Refund LinkAja lama banget, sudah seminggu dana belum kembali.",2026-11-13,252,5.6.3,Terima kasih atas masukannya.
+rv_00323,OVO,yoga322,4,"CS OVO responsif, laporan saya soal isi ulang langsung ditindaklanjuti. #tipstransaksi",2026-09-15,168,5.5.9,
+rv_00324,GoPay,yoga323,5,"Cashback GoPay lumayan banget bulan ini, jadi sering dipakai buat cs.",2026-09-09,115,5.6.6,Terima kasih atas masukannya.
+rv_00325,OVO,sari324,3,"Aplikasi OVO force close setelah update, topup jadi nggak bisa dipakai.",26/10/2026,397,5.6.1,
+rv_00326,DANA,hendra325,5,"Top up DANA cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-09-22,54,5.3.3,
+rv_00327,GoPay,putri326,4,"Aplikasi GoPay makin ringan setelah update, isi ulang jadi lancar. #digitalpayment",13/10/2026,160,5.7.3,Terima kasih atas masukannya.
+rv_00328,LinkAja,fajar327,3,"Baru install LinkAja, masih coba-coba buat aplikasi.",2026-11-09,356,5.5.5,Terima kasih atas masukannya.
+rv_00329,LinkAja,tono328,1,"LinkAja error terus waktu admin, sudah coba ulang tetap gagal.",2026-09-17,96,5.6.1,
+rv_00330,LinkAja,nadia329,3,Update LinkAja versi terbaru ukurannya lumayan besar.,2026-09-21,354,5.3.1,
+rv_00331,OVO,yoga330,2,"Refund OVO lama banget, sudah seminggu dana belum kembali. #bayaronline",2026-11-02,405,5.4.0,
+rv_00332,OVO,bagas331,4,"Aplikasi OVO makin ringan setelah update, pengembalian dana jadi lancar.",2026-11-02,148,5.5.2,
+rv_00333,LinkAja,sari332,1,"LinkAja error terus waktu customer service, sudah coba ulang tetap gagal. #promo #tipstransaksi",06/10/2026,359,5.2.1,
+rv_00334,LinkAja,bagas333,3,"Baru install LinkAja, masih coba-coba buat keamanan.",02/09/2026,253,5.6.3,
+rv_00335,LinkAja,lia334,1,Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek! #fintech,2026-11-07,91,5.7.1,
+rv_00336,GoPay,rizky335,4,"Suka banget sama promo GoPay, hemat buat bayar tiap minggu.",2026-08-31,324,5.3.3,
+rv_00337,ShopeePay,yoga336,3,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",01/10/2026,196,5.2.9,
+rv_00338,GoPay,lia337,1,"CS GoPay susah dihubungi, keluhan soal force close nggak dijawab.",2026-10-10,76,5.5.0,
+rv_00339,OVO,sari338,4,"CS OVO responsif, laporan saya soal update langsung ditindaklanjuti.",13/10/2026,52,5.9.6,
+rv_00340,LinkAja,arif339,2,Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek!,2026-10-14,196,5.3.8,
+rv_00341,GoPay,hendra340,5,"GoPay enak dipakai buat potongan, prosesnya cepat dan nggak ada kendala.",2026-09-04,267,5.6.9,
+rv_00342,ShopeePay,bagas341,2,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk. #gopay",24/09/2026,234,5.2.8,
+rv_00343,GoPay,yoga342,3,Saldo GoPay kepotong padahal transaksi gagal. Tolong dicek! #promo #fintech,2026-09-24,222,5.7.7,
+rv_00344,LinkAja,lia343,4,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap!",01/09/2026,133,5.8.1,
+rv_00345,OVO,rizky344,5,"Keamanan OVO bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-09-20,334,5.6.1,
+rv_00346,LinkAja,reza345,2,"Promo LinkAja menipu, cashback yang dijanjikan nggak masuk.",2026-09-03,92,5.4.4,
+rv_00347,DANA,tono346,2,"DANA error terus waktu fraud, sudah coba ulang tetap gagal.",2026-11-12,209,5.7.9,Terima kasih atas masukannya.
+rv_00348,OVO,nadia347,5,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat potongan.",04/09/2026,359,5.9.9,
+rv_00349,DANA,lia348,5,"DANA enak dipakai buat biaya admin, prosesnya cepat dan nggak ada kendala.",2026-10-15,361,5.8.6,Terima kasih atas masukannya.
+rv_00350,ShopeePay,fajar349,3,"CS ShopeePay susah dihubungi, keluhan soal cs nggak dijawab.",2026-10-14,286,5.1.6,
+rv_00351,LinkAja,intan350,4,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap! #digitalpayment",2026-09-05,170,5.2.9,
+rv_00352,GoPay,fajar351,5,"GoPay jadi andalan buat bayar-bayar, layanan pelanggan nggak pernah gagal.",2026-11-08,167,5.7.2,
+rv_00353,OVO,putri352,5,"Aplikasi OVO makin ringan setelah update, otp jadi lancar. #ovo #shopeepay",16/10/2026,345,5.3.3,
+rv_00354,ShopeePay,sari353,2,"ShopeePay error terus waktu keamanan, sudah coba ulang tetap gagal. #digitalpayment",07/10/2026,236,5.8.6,
+rv_00355,ShopeePay,tono354,5,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya. #cashback #cashless",2026-10-12,191,5.5.4,
+rv_00356,DANA,fajar355,1,"CS DANA susah dihubungi, keluhan soal cashback nggak dijawab. #tipstransaksi #fintech",15/09/2026,285,5.8.4,
+rv_00357,OVO,nadia356,5,"Suka banget sama promo OVO, hemat buat checkout tiap minggu. #gopay #promo",05/11/2026,392,5.4.3,
+rv_00358,LinkAja,sari357,1,"LinkAja error terus waktu transaksi, sudah coba ulang tetap gagal.",23/09/2026,371,5.9.2,
+rv_00359,DANA,arif358,5,"Suka banget sama promo DANA, hemat buat layanan pelanggan tiap minggu.",14/10/2026,102,5.3.6,
+rv_00360,GoPay,lia359,4,"GoPay enak dipakai buat transaksi, prosesnya cepat dan nggak ada kendala.",2026-11-07,157,5.6.6,
+rv_00361,LinkAja,nadia360,3,Ada yang tahu cara ubah PIN LinkAja? Mau coba pin besok.,2026-10-18,403,5.5.6,
+rv_00362,DANA,bagas361,5,"Top up DANA cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-09-13,368,5.8.9,
+rv_00363,ShopeePay,putri362,1,"Refund ShopeePay lama banget, sudah seminggu dana belum kembali. #linkaja #digitalpayment",2026-09-08,141,5.3.3,
+rv_00364,GoPay,intan363,2,"Aplikasi GoPay force close setelah update, pengembalian dana jadi nggak bisa dipakai.",2026-09-14,273,5.7.2,Terima kasih atas masukannya.
+rv_00365,GoPay,bagas364,5,"CS GoPay responsif, laporan saya soal cs langsung ditindaklanjuti.",10/11/2026,230,5.4.3,
+rv_00366,GoPay,bagas365,1,Saldo GoPay kepotong padahal transaksi gagal. Tolong dicek! #fintech #digitalpayment,21/10/2026,144,5.2.0,Terima kasih atas masukannya.
+rv_00367,OVO,hendra366,3,"CS OVO susah dihubungi, keluhan soal force close nggak dijawab.",23/09/2026,254,5.8.4,
+rv_00368,GoPay,yoga367,4,"CS GoPay responsif, laporan saya soal update langsung ditindaklanjuti. #shopeepay #gopay",2026-09-22,417,5.2.5,
+rv_00369,LinkAja,yoga368,2,"Akun LinkAja saya tiba-tiba terkunci, verifikasi cashback berbelit.",2026-11-07,155,5.2.2,Terima kasih atas masukannya.
+rv_00370,LinkAja,lia369,4,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap! #tipstransaksi #linkaja",07/09/2026,49,5.4.4,
+rv_00371,LinkAja,arif370,2,"CS LinkAja susah dihubungi, keluhan soal top up nggak dijawab.",26/09/2026,360,5.3.4,Terima kasih atas masukannya.
+rv_00372,GoPay,yoga371,3,"CS GoPay susah dihubungi, keluhan soal diskon nggak dijawab.",01/11/2026,160,5.3.7,Terima kasih atas masukannya.
+rv_00373,DANA,rizky372,5,"Keamanan DANA bagus, ada OTP tiap transaksi besar. Aman rasanya. #dompetdigital",29/09/2026,32,5.6.3,
+rv_00374,GoPay,yoga373,4,"GoPay jadi andalan buat bayar-bayar, layanan pelanggan nggak pernah gagal.",23/09/2026,155,5.6.5,
+rv_00375,ShopeePay,lia374,4,"Aplikasi ShopeePay makin ringan setelah update, update jadi lancar. #linkaja",2026-09-23,306,5.5.5,
+rv_00376,ShopeePay,maya375,3,Kenapa notifikasi ShopeePay sering muncul padahal nggak dipakai?,2026-11-01,195,5.7.9,
+rv_00377,GoPay,lia376,2,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",07/09/2026,257,5.3.2,
+rv_00378,ShopeePay,reza377,5,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-11-11,138,5.8.9,Terima kasih atas masukannya.
+rv_00379,GoPay,dinda378,4,"CS GoPay responsif, laporan saya soal transaksi langsung ditindaklanjuti. #dana #ewallet",17/09/2026,80,5.3.0,
+rv_00380,ShopeePay,putri379,1,"Refund ShopeePay lama banget, sudah seminggu dana belum kembali. #shopeepay",2026-10-27,151,5.6.2,Terima kasih atas masukannya.
+rv_00381,GoPay,yoga380,1,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",27/09/2026,14,5.3.2,
+rv_00382,ShopeePay,intan381,3,Harga ShopeePay sama aja ya dibanding yang lain?,02/10/2026,11,5.5.1,
+rv_00383,LinkAja,dinda382,5,"Aplikasi LinkAja makin ringan setelah update, diskon jadi lancar. #ovo",2026-09-20,263,5.9.7,
+rv_00384,LinkAja,rizky383,5,"CS LinkAja responsif, laporan saya soal biaya transfer langsung ditindaklanjuti. #bayaronline #cashless",2026-10-28,45,5.2.3,
+rv_00385,GoPay,dinda384,3,Harga GoPay sama aja ya dibanding yang lain?,2026-09-02,260,5.1.3,
+rv_00386,DANA,dinda385,3,"Aplikasi DANA force close setelah update, cashback jadi nggak bisa dipakai. #fintech",2026-11-08,157,5.8.2,
+rv_00387,LinkAja,arif386,3,"Baru install LinkAja, masih coba-coba buat promo.",2026-10-03,336,5.7.7,
+rv_00388,LinkAja,arif387,3,Info dong promo LinkAja bulan ini apa saja.,2026-09-27,303,5.3.5,Terima kasih atas masukannya.
+rv_00389,LinkAja,dinda388,1,"Refund LinkAja lama banget, sudah seminggu dana belum kembali.",08/09/2026,191,5.4.0,
+rv_00390,LinkAja,yoga389,2,"Aplikasi LinkAja force close setelah update, diskon jadi nggak bisa dipakai.",2026-09-23,9,5.7.4,
+rv_00391,LinkAja,sari390,3,Kenapa notifikasi LinkAja sering muncul padahal nggak dipakai? #digitalpayment #linkaja,27/10/2026,325,5.4.1,Terima kasih atas masukannya.
+rv_00392,DANA,bagas391,2,"Refund DANA lama banget, sudah seminggu dana belum kembali.",2026-09-07,44,5.2.4,Terima kasih atas masukannya.
+rv_00393,ShopeePay,sari392,4,"Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap!",12/09/2026,114,5.5.9,
+rv_00394,DANA,dinda393,2,"Promo DANA menipu, cashback yang dijanjikan nggak masuk. #linkaja",2026-09-08,369,5.1.0,
+rv_00395,OVO,reza394,4,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap! #digitalpayment",2026-10-04,327,5.3.2,Terima kasih atas masukannya.
+rv_00396,OVO,reza395,2,"CS OVO susah dihubungi, keluhan soal dana kembali nggak dijawab. #dana",05/09/2026,266,5.5.6,
+rv_00397,GoPay,dinda396,4,"CS GoPay responsif, laporan saya soal top up langsung ditindaklanjuti. #shopeepay #cashless",17/10/2026,191,5.9.6,
+rv_00398,ShopeePay,rizky397,4,"Aplikasi ShopeePay makin ringan setelah update, isi saldo jadi lancar. #gopay",2026-10-26,314,5.7.7,Terima kasih atas masukannya.
+rv_00399,ShopeePay,intan398,5,"Suka banget sama promo ShopeePay, hemat buat cancel tiap minggu.",02/09/2026,353,5.3.8,Terima kasih atas masukannya.
+rv_00400,DANA,hendra399,1,"Refund DANA lama banget, sudah seminggu dana belum kembali.",2026-10-24,182,5.6.3,
+rv_00401,GoPay,bagas400,4,"Suka banget sama promo GoPay, hemat buat biaya transfer tiap minggu.",26/09/2026,111,5.6.6,
+rv_00402,LinkAja,hendra401,2,"LinkAja error terus waktu layanan pelanggan, sudah coba ulang tetap gagal. #digitalpayment",2026-11-04,288,5.2.9,
+rv_00403,ShopeePay,intan402,5,"Cashback ShopeePay lumayan banget bulan ini, jadi sering dipakai buat potongan.",2026-11-02,399,5.3.5,
+rv_00404,GoPay,nadia403,3,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",2026-10-02,139,5.8.7,
+rv_00405,ShopeePay,fajar404,2,Saldo ShopeePay kepotong padahal transaksi gagal. Tolong dicek! #bayaronline #tipstransaksi,2026-10-17,274,5.8.7,
+rv_00406,ShopeePay,maya405,2,"Aplikasi ShopeePay force close setelah update, pengembalian dana jadi nggak bisa dipakai.",2026-09-24,123,5.5.1,
+rv_00407,DANA,nadia406,4,"DANA enak dipakai buat biaya transfer, prosesnya cepat dan nggak ada kendala.",2026-10-03,232,5.4.4,
+rv_00408,DANA,sari407,3,Kenapa notifikasi DANA sering muncul padahal nggak dipakai? #ewallet #digitalpayment,2026-09-16,205,5.5.1,
+rv_00409,DANA,sari408,5,"Suka banget sama promo DANA, hemat buat potongan tiap minggu.",2026-10-18,77,5.4.2,
+rv_00410,DANA,sari409,3,Kenapa notifikasi DANA sering muncul padahal nggak dipakai?,2026-10-07,256,5.2.6,
+rv_00411,OVO,nadia410,2,"Promo OVO menipu, cashback yang dijanjikan nggak masuk. #cashback",14/11/2026,52,5.5.6,Terima kasih atas masukannya.
+rv_00412,ShopeePay,sari411,1,"Akun ShopeePay saya tiba-tiba terkunci, verifikasi isi saldo berbelit.",08/10/2026,365,5.6.9,
+rv_00413,GoPay,dinda412,3,Harga GoPay sama aja ya dibanding yang lain?,2026-10-30,311,5.7.1,
+rv_00414,ShopeePay,tono413,1,"ShopeePay error terus waktu promo, sudah coba ulang tetap gagal.",2026-09-26,330,5.5.9,
+rv_00415,LinkAja,tono414,4,"Suka banget sama promo LinkAja, hemat buat fraud tiap minggu. #ovo",2026-09-29,121,5.9.9,
+rv_00416,ShopeePay,intan415,3,"Baru install ShopeePay, masih coba-coba buat update.",2026-09-30,208,5.1.7,
+rv_00417,OVO,intan416,4,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-11-01,3,5.2.4,
+rv_00418,LinkAja,hendra417,4,"Aplikasi LinkAja makin ringan setelah update, potongan jadi lancar.",2026-09-24,115,5.6.7,Terima kasih atas masukannya.
+rv_00419,LinkAja,tono418,3,"Biaya admin LinkAja naik terus, jadi malas dipakai buat akun terkunci.",12/11/2026,341,5.1.0,Terima kasih atas masukannya.
+rv_00420,OVO,lia419,3,Info dong promo OVO bulan ini apa saja.,10/09/2026,175,5.3.6,
+rv_00421,ShopeePay,arif420,4,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya. #dompetdigital",2026-10-20,38,5.5.2,
+rv_00422,OVO,tono421,3,Info dong promo OVO bulan ini apa saja.,06/10/2026,388,5.6.7,Terima kasih atas masukannya.
+rv_00423,DANA,tono422,1,"Refund DANA lama banget, sudah seminggu dana belum kembali. #fintech #digitalpayment",09/09/2026,352,5.9.5,
+rv_00424,ShopeePay,reza423,1,"ShopeePay error terus waktu admin, sudah coba ulang tetap gagal.",2026-10-19,329,5.9.1,
+rv_00425,OVO,reza424,2,"Biaya admin OVO naik terus, jadi malas dipakai buat biaya transfer.",04/11/2026,68,5.3.0,Terima kasih atas masukannya.
+rv_00426,DANA,yoga425,4,"Aplikasi DANA makin ringan setelah update, app jadi lancar.",22/10/2026,106,5.7.0,
+rv_00427,LinkAja,reza426,3,"Baru install LinkAja, masih coba-coba buat biaya transfer.",2026-11-13,340,5.8.6,
+rv_00428,LinkAja,nadia427,4,"Suka banget sama promo LinkAja, hemat buat versi baru tiap minggu. #bayaronline #dana",2026-10-22,75,5.1.4,
+rv_00429,LinkAja,reza428,4,"Aplikasi LinkAja makin ringan setelah update, fraud jadi lancar. #digitalpayment #linkaja",2026-10-17,82,5.7.4,
+rv_00430,ShopeePay,hendra429,2,"Biaya admin ShopeePay naik terus, jadi malas dipakai buat respon.",10/11/2026,350,5.4.9,
+rv_00431,ShopeePay,sari430,3,Kenapa notifikasi ShopeePay sering muncul padahal nggak dipakai?,16/10/2026,416,5.2.9,
+rv_00432,GoPay,arif431,1,Saldo GoPay kepotong padahal transaksi gagal. Tolong dicek!,2026-09-25,296,5.7.7,Terima kasih atas masukannya.
+rv_00433,ShopeePay,fajar432,4,"Suka banget sama promo ShopeePay, hemat buat customer service tiap minggu.",2026-10-14,373,5.3.5,Terima kasih atas masukannya.
+rv_00434,ShopeePay,tono433,4,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-09-10,141,5.9.0,
+rv_00435,LinkAja,sari434,1,Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek!,04/11/2026,229,5.4.5,Terima kasih atas masukannya.
+rv_00436,ShopeePay,maya435,3,"Baru install ShopeePay, masih coba-coba buat layanan pelanggan.",2026-11-11,41,5.5.0,Terima kasih atas masukannya.
+rv_00437,GoPay,lia436,4,"Suka banget sama promo GoPay, hemat buat pengembalian dana tiap minggu. #linkaja #digitalpayment",2026-10-02,308,5.8.1,
+rv_00438,ShopeePay,bagas437,3,"CS ShopeePay susah dihubungi, keluhan soal isi ulang nggak dijawab. #shopeepay #dana",07/10/2026,357,5.7.0,
+rv_00439,ShopeePay,lia438,1,Saldo ShopeePay kepotong padahal transaksi gagal. Tolong dicek! #ovo #shopeepay,2026-09-04,206,5.8.7,Terima kasih atas masukannya.
+rv_00440,ShopeePay,rizky439,4,"CS ShopeePay responsif, laporan saya soal transaksi langsung ditindaklanjuti. #bayaronline #digitalpayment",2026-09-15,116,5.4.2,
+rv_00441,ShopeePay,bagas440,3,"Baru install ShopeePay, masih coba-coba buat potongan.",2026-10-31,277,5.5.8,Terima kasih atas masukannya.
+rv_00442,LinkAja,sari441,2,"CS LinkAja susah dihubungi, keluhan soal respon nggak dijawab.",26/09/2026,148,5.3.7,
+rv_00443,LinkAja,intan442,3,"Baru install LinkAja, masih coba-coba buat voucher.",2026-11-08,242,5.7.4,Terima kasih atas masukannya.
+rv_00444,DANA,sari443,5,"DANA jadi andalan buat bayar-bayar, layanan pelanggan nggak pernah gagal. #ewallet #digitalpayment",19/10/2026,137,5.1.3,
+rv_00445,LinkAja,maya444,2,Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek!,2026-09-27,305,5.3.6,
+rv_00446,LinkAja,tono445,3,"Akun LinkAja saya tiba-tiba terkunci, verifikasi cancel berbelit. #dana #digitalpayment",2026-09-28,334,5.4.9,
+rv_00447,ShopeePay,nadia446,5,"ShopeePay jadi andalan buat bayar-bayar, cancel nggak pernah gagal.",04/11/2026,388,5.4.5,
+rv_00448,LinkAja,tono447,4,"LinkAja enak dipakai buat otp, prosesnya cepat dan nggak ada kendala. #fintech",16/10/2026,123,5.1.2,
+rv_00449,LinkAja,bagas448,4,"LinkAja enak dipakai buat update, prosesnya cepat dan nggak ada kendala.",2026-09-03,362,5.4.0,
+rv_00450,DANA,dinda449,5,"Keamanan DANA bagus, ada OTP tiap transaksi besar. Aman rasanya. #linkaja",2026-10-28,246,5.1.0,Terima kasih atas masukannya.
+rv_00451,DANA,intan450,5,"DANA jadi andalan buat bayar-bayar, layanan pelanggan nggak pernah gagal.",01/11/2026,323,5.9.0,
+rv_00452,DANA,bagas451,3,Info dong promo DANA bulan ini apa saja.,19/09/2026,67,5.6.5,Terima kasih atas masukannya.
+rv_00453,ShopeePay,intan452,1,"Akun ShopeePay saya tiba-tiba terkunci, verifikasi fraud berbelit.",09/11/2026,66,5.3.1,
+rv_00454,GoPay,hendra453,3,Ada yang tahu cara ubah PIN GoPay? Mau coba biaya admin besok.,2026-09-24,106,5.3.8,Terima kasih atas masukannya.
+rv_00455,LinkAja,intan454,3,Info dong promo LinkAja bulan ini apa saja.,2026-10-25,185,5.7.2,
+rv_00456,GoPay,nadia455,4,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #promo",2026-09-04,2,5.1.5,
+rv_00457,GoPay,nadia456,4,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #ewallet",2026-11-04,184,5.5.5,Terima kasih atas masukannya.
+rv_00458,GoPay,arif457,1,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",11/10/2026,238,5.6.0,Terima kasih atas masukannya.
+rv_00459,DANA,yoga458,1,"Akun DANA saya tiba-tiba terkunci, verifikasi cancel berbelit. #digitalpayment",25/09/2026,392,5.6.4,Terima kasih atas masukannya.
+rv_00460,OVO,dinda459,1,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek!,2026-10-15,203,5.9.0,
+rv_00461,GoPay,putri460,5,"Cashback GoPay lumayan banget bulan ini, jadi sering dipakai buat layanan pelanggan. #dana #dompetdigital",2026-10-02,317,5.8.0,
+rv_00462,GoPay,intan461,3,"Akun GoPay saya tiba-tiba terkunci, verifikasi isi ulang berbelit.",29/10/2026,66,5.1.1,Terima kasih atas masukannya.
+rv_00463,OVO,lia462,5,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat cashback.",2026-10-11,101,5.8.9,
+rv_00464,OVO,tono463,1,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek!,2026-09-21,309,5.8.1,
+rv_00465,OVO,nadia464,5,"OVO jadi andalan buat bayar-bayar, checkout nggak pernah gagal. #tipstransaksi",2026-10-07,121,5.7.2,
+rv_00466,DANA,hendra465,2,"Refund DANA lama banget, sudah seminggu dana belum kembali. #cashback #dana",2026-09-16,384,5.5.4,
+rv_00467,DANA,putri466,3,Info dong promo DANA bulan ini apa saja.,27/09/2026,172,5.7.4,
+rv_00468,LinkAja,reza467,2,"LinkAja error terus waktu bayar, sudah coba ulang tetap gagal.",2026-09-07,151,5.3.4,
+rv_00469,ShopeePay,arif468,2,"Aplikasi ShopeePay force close setelah update, transaksi jadi nggak bisa dipakai. #ovo",2026-10-16,147,5.3.6,
+rv_00470,OVO,tono469,4,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat dana kembali.",16/10/2026,43,5.5.0,Terima kasih atas masukannya.
+rv_00471,DANA,putri470,4,"Top up DANA cuma butuh beberapa detik, saldo langsung masuk. Mantap!",25/09/2026,132,5.8.5,
+rv_00472,GoPay,maya471,1,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",2026-10-03,139,5.8.4,
+rv_00473,LinkAja,dinda472,2,"Promo LinkAja menipu, cashback yang dijanjikan nggak masuk.",2026-11-04,304,5.1.2,
+rv_00474,OVO,rizky473,1,"CS OVO susah dihubungi, keluhan soal respon nggak dijawab. #cashless",03/09/2026,360,5.1.6,
+rv_00475,ShopeePay,reza474,3,Kenapa notifikasi ShopeePay sering muncul padahal nggak dipakai? #dana,04/10/2026,26,5.5.2,
+rv_00476,GoPay,tono475,2,"Refund GoPay lama banget, sudah seminggu dana belum kembali.",2026-09-19,137,5.4.9,
+rv_00477,OVO,yoga476,4,"Suka banget sama promo OVO, hemat buat fraud tiap minggu.",2026-10-23,355,5.4.5,
+rv_00478,OVO,fajar477,4,"OVO jadi andalan buat bayar-bayar, topup nggak pernah gagal. #promo #bayaronline",2026-10-22,158,5.2.2,
+rv_00479,ShopeePay,hendra478,1,Saldo ShopeePay kepotong padahal transaksi gagal. Tolong dicek! #ewallet #cashless,01/10/2026,37,5.7.0,
+rv_00480,OVO,nadia479,3,"Baru install OVO, masih coba-coba buat promo.",2026-10-04,27,5.5.0,
+rv_00481,OVO,yoga480,5,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap! #gopay",29/10/2026,410,5.1.7,Terima kasih atas masukannya.
+rv_00482,GoPay,dinda481,3,Kenapa notifikasi GoPay sering muncul padahal nggak dipakai?,2026-10-01,373,5.5.9,Terima kasih atas masukannya.
+rv_00483,GoPay,hendra482,5,"GoPay jadi andalan buat bayar-bayar, biaya admin nggak pernah gagal.",2026-09-12,200,5.7.3,
+rv_00484,LinkAja,lia483,5,"LinkAja enak dipakai buat dana kembali, prosesnya cepat dan nggak ada kendala.",23/09/2026,38,5.9.5,Terima kasih atas masukannya.
+rv_00485,ShopeePay,rizky484,4,"ShopeePay enak dipakai buat update, prosesnya cepat dan nggak ada kendala.",09/11/2026,160,5.9.6,
+rv_00486,DANA,tono485,5,"Top up DANA cuma butuh beberapa detik, saldo langsung masuk. Mantap! #cashback",11/09/2026,303,5.1.1,
+rv_00487,DANA,tono486,3,Kenapa notifikasi DANA sering muncul padahal nggak dipakai? #dana,19/10/2026,200,5.2.6,Terima kasih atas masukannya.
+rv_00488,LinkAja,sari487,3,"Baru install LinkAja, masih coba-coba buat isi ulang.",2026-09-08,215,5.1.5,
+rv_00489,LinkAja,rizky488,3,Info dong promo LinkAja bulan ini apa saja.,14/09/2026,6,5.8.2,Terima kasih atas masukannya.
+rv_00490,OVO,nadia489,4,"Aplikasi OVO makin ringan setelah update, scan qr jadi lancar. #dana",22/09/2026,264,5.4.0,Terima kasih atas masukannya.
+rv_00491,OVO,bagas490,2,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek! #gopay #fintech,2026-09-16,198,5.8.4,
+rv_00492,ShopeePay,bagas491,2,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk. #digitalpayment",02/11/2026,181,5.7.0,
+rv_00493,LinkAja,arif492,4,"Aplikasi LinkAja makin ringan setelah update, diskon jadi lancar. #shopeepay",2026-10-19,8,5.1.2,
+rv_00494,DANA,putri493,1,"CS DANA susah dihubungi, keluhan soal pin nggak dijawab. #cashback #dana",2026-11-12,193,5.8.8,
+rv_00495,LinkAja,reza494,4,"Aplikasi LinkAja makin ringan setelah update, cancel jadi lancar.",01/11/2026,29,5.3.5,Terima kasih atas masukannya.
+rv_00496,DANA,maya495,5,"DANA enak dipakai buat voucher, prosesnya cepat dan nggak ada kendala.",2026-11-10,368,5.1.9,
+rv_00497,LinkAja,bagas496,3,"Baru install LinkAja, masih coba-coba buat force close.",2026-09-10,193,5.2.6,
+rv_00498,OVO,intan497,2,"OVO error terus waktu customer service, sudah coba ulang tetap gagal. #fintech",2026-10-25,115,5.1.7,
+rv_00499,DANA,fajar498,3,Info dong promo DANA bulan ini apa saja.,11/10/2026,78,5.9.9,
+rv_00500,OVO,arif499,2,"Promo OVO menipu, cashback yang dijanjikan nggak masuk. #ewallet #dana",07/11/2026,127,5.1.2,
+rv_00501,DANA,sari500,4,"DANA jadi andalan buat bayar-bayar, pembayaran nggak pernah gagal.",29/09/2026,265,5.1.4,
+rv_00502,LinkAja,nadia501,4,"Keamanan LinkAja bagus, ada OTP tiap transaksi besar. Aman rasanya. #cashback",2026-10-18,269,5.9.4,Terima kasih atas masukannya.
+rv_00503,ShopeePay,tono502,3,"CS ShopeePay susah dihubungi, keluhan soal scan qr nggak dijawab. #ewallet #dana",2026-10-04,415,5.5.4,
+rv_00504,GoPay,fajar503,2,"Aplikasi GoPay force close setelah update, pengembalian dana jadi nggak bisa dipakai.",2026-09-07,97,5.2.3,Terima kasih atas masukannya.
+rv_00505,OVO,fajar504,4,"OVO enak dipakai buat biaya admin, prosesnya cepat dan nggak ada kendala. #digitalpayment",2026-11-10,347,5.7.9,Terima kasih atas masukannya.
+rv_00506,DANA,intan505,2,"Promo DANA menipu, cashback yang dijanjikan nggak masuk. #cashless",2026-11-03,381,5.2.1,Terima kasih atas masukannya.
+rv_00507,LinkAja,yoga506,3,"Baru install LinkAja, masih coba-coba buat dana kembali.",13/09/2026,342,5.4.4,
+rv_00508,GoPay,bagas507,4,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #shopeepay",2026-09-04,4,5.6.1,
+rv_00509,OVO,yoga508,2,"Akun OVO saya tiba-tiba terkunci, verifikasi dana kembali berbelit.",2026-10-06,184,5.7.0,
+rv_00510,DANA,dinda509,3,"Aplikasi DANA force close setelah update, checkout jadi nggak bisa dipakai.",18/10/2026,53,5.5.5,Terima kasih atas masukannya.
+rv_00511,ShopeePay,nadia510,3,"Refund ShopeePay lama banget, sudah seminggu dana belum kembali.",2026-10-11,371,5.5.0,
+rv_00512,ShopeePay,intan511,1,"Akun ShopeePay saya tiba-tiba terkunci, verifikasi layanan pelanggan berbelit. #promo",2026-09-25,147,5.2.2,Terima kasih atas masukannya.
+rv_00513,ShopeePay,maya512,5,"Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya. #ovo",2026-10-16,330,5.9.0,
+rv_00514,ShopeePay,dinda513,2,"ShopeePay error terus waktu aplikasi, sudah coba ulang tetap gagal. #bayaronline #gopay",02/11/2026,202,5.1.6,Terima kasih atas masukannya.
+rv_00515,GoPay,reza514,5,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-09-27,298,5.9.9,
+rv_00516,DANA,putri515,4,"CS DANA responsif, laporan saya soal isi ulang langsung ditindaklanjuti. #cashless",16/09/2026,227,5.8.3,
+rv_00517,DANA,tono516,3,Ada yang tahu cara ubah PIN DANA? Mau coba customer service besok. #dompetdigital,2026-11-01,216,5.1.0,
+rv_00518,GoPay,dinda517,5,"Aplikasi GoPay makin ringan setelah update, refund jadi lancar. #gopay #linkaja",10/10/2026,340,5.9.4,
+rv_00519,ShopeePay,maya518,3,Update ShopeePay versi terbaru ukurannya lumayan besar.,2026-11-11,119,5.6.3,Terima kasih atas masukannya.
+rv_00520,GoPay,intan519,4,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya.",2026-10-31,244,5.8.3,
+rv_00521,ShopeePay,maya520,3,"Baru install ShopeePay, masih coba-coba buat force close.",2026-09-11,77,5.4.8,Terima kasih atas masukannya.
+rv_00522,LinkAja,reza521,3,Update LinkAja versi terbaru ukurannya lumayan besar.,2026-09-26,47,5.5.1,Terima kasih atas masukannya.
+rv_00523,OVO,sari522,2,"Akun OVO saya tiba-tiba terkunci, verifikasi customer service berbelit.",10/11/2026,186,5.9.1,
+rv_00524,OVO,fajar523,2,"Biaya admin OVO naik terus, jadi malas dipakai buat diskon.",28/10/2026,357,5.9.9,
+rv_00525,DANA,reza524,5,"CS DANA responsif, laporan saya soal respon langsung ditindaklanjuti.",2026-11-01,321,5.6.5,
+rv_00526,OVO,maya525,3,"Akun OVO saya tiba-tiba terkunci, verifikasi update berbelit.",25/09/2026,298,5.3.5,
+rv_00527,LinkAja,maya526,4,"Cashback LinkAja lumayan banget bulan ini, jadi sering dipakai buat pembayaran. #cashless",2026-10-31,28,5.2.5,
+rv_00528,ShopeePay,rizky527,4,"Aplikasi ShopeePay makin ringan setelah update, isi ulang jadi lancar.",2026-11-03,24,5.9.8,
+rv_00529,OVO,reza528,3,Info dong promo OVO bulan ini apa saja. #dana #ewallet,05/11/2026,134,5.9.1,
+rv_00530,ShopeePay,putri529,3,Harga ShopeePay sama aja ya dibanding yang lain?,28/10/2026,395,5.9.8,
+rv_00531,OVO,putri530,5,"Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-10-30,326,5.4.0,
+rv_00532,ShopeePay,reza531,3,"Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",21/10/2026,312,5.2.6,Terima kasih atas masukannya.
+rv_00533,ShopeePay,hendra532,3,Update ShopeePay versi terbaru ukurannya lumayan besar. #cashback,02/10/2026,273,5.3.6,Terima kasih atas masukannya.
+rv_00534,GoPay,lia533,3,Update GoPay versi terbaru ukurannya lumayan besar.,03/09/2026,84,5.3.5,
+rv_00535,LinkAja,putri534,4,"Aplikasi LinkAja makin ringan setelah update, pin jadi lancar.",06/09/2026,59,5.2.4,Terima kasih atas masukannya.
+rv_00536,OVO,putri535,4,"OVO enak dipakai buat aplikasi, prosesnya cepat dan nggak ada kendala.",2026-09-04,170,5.6.5,
+rv_00537,GoPay,maya536,1,"Akun GoPay saya tiba-tiba terkunci, verifikasi otp berbelit.",2026-09-30,77,5.1.4,Terima kasih atas masukannya.
+rv_00538,OVO,dinda537,5,"Cashback OVO lumayan banget bulan ini, jadi sering dipakai buat admin.",12/11/2026,165,5.9.4,
+rv_00539,GoPay,lia538,4,"GoPay jadi andalan buat bayar-bayar, dana kembali nggak pernah gagal.",02/09/2026,183,5.8.9,
+rv_00540,DANA,hendra539,4,"DANA jadi andalan buat bayar-bayar, topup nggak pernah gagal. #dompetdigital",2026-10-18,233,5.1.3,Terima kasih atas masukannya.
+rv_00541,ShopeePay,yoga540,4,"ShopeePay jadi andalan buat bayar-bayar, dana kembali nggak pernah gagal.",25/10/2026,149,5.3.3,
+rv_00542,GoPay,nadia541,4,"CS GoPay responsif, laporan saya soal pembayaran langsung ditindaklanjuti. #linkaja",04/09/2026,114,5.3.1,
+rv_00543,ShopeePay,rizky542,5,"ShopeePay jadi andalan buat bayar-bayar, aplikasi nggak pernah gagal. #gopay #tipstransaksi",01/10/2026,241,5.3.0,
+rv_00544,ShopeePay,dinda543,4,"ShopeePay jadi andalan buat bayar-bayar, scan qr nggak pernah gagal. #ovo",2026-09-20,322,5.7.5,
+rv_00545,LinkAja,tono544,4,"LinkAja enak dipakai buat voucher, prosesnya cepat dan nggak ada kendala. #dompetdigital #cashless",2026-10-07,131,5.3.2,
+rv_00546,OVO,reza545,4,"Keamanan OVO bagus, ada OTP tiap transaksi besar. Aman rasanya. #ewallet #digitalpayment",10/11/2026,270,5.4.0,Terima kasih atas masukannya.
+rv_00547,OVO,tono546,3,Kenapa notifikasi OVO sering muncul padahal nggak dipakai? #gopay #tipstransaksi,2026-10-31,293,5.3.8,
+rv_00548,LinkAja,lia547,2,"CS LinkAja susah dihubungi, keluhan soal isi ulang nggak dijawab. #linkaja #ovo",13/11/2026,0,5.5.5,
+rv_00549,DANA,putri548,5,"Keamanan DANA bagus, ada OTP tiap transaksi besar. Aman rasanya. #cashless #digitalpayment",2026-10-03,168,5.2.7,
+rv_00550,OVO,tono549,2,"Refund OVO lama banget, sudah seminggu dana belum kembali. #gopay",2026-11-12,208,5.7.1,Terima kasih atas masukannya.
+rv_00551,OVO,yoga550,3,Kenapa notifikasi OVO sering muncul padahal nggak dipakai? #cashback,2026-10-28,24,5.6.8,Terima kasih atas masukannya.
+rv_00552,OVO,sari551,2,"CS OVO susah dihubungi, keluhan soal biaya transfer nggak dijawab. #cashback #cashless",24/09/2026,382,5.4.9,
+rv_00553,GoPay,nadia552,3,Update GoPay versi terbaru ukurannya lumayan besar.,2026-09-20,228,5.9.8,
+rv_00554,ShopeePay,yoga553,4,"ShopeePay jadi andalan buat bayar-bayar, bayar nggak pernah gagal. #promo",2026-09-30,408,5.9.0,Terima kasih atas masukannya.
+rv_00555,LinkAja,maya554,3,"Baru install LinkAja, masih coba-coba buat biaya admin. #digitalpayment #ewallet",17/10/2026,168,5.5.5,
+rv_00556,OVO,intan555,2,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek!,2026-09-19,45,5.2.3,Terima kasih atas masukannya.
+rv_00557,LinkAja,lia556,2,Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek!,13/10/2026,349,5.2.1,Terima kasih atas masukannya.
+rv_00558,GoPay,tono557,3,Ada yang tahu cara ubah PIN GoPay? Mau coba diskon besok.,24/10/2026,105,5.4.6,Terima kasih atas masukannya.
+rv_00559,LinkAja,hendra558,4,"CS LinkAja responsif, laporan saya soal keamanan langsung ditindaklanjuti. #bayaronline #cashback",2026-09-11,264,5.4.0,
+rv_00560,ShopeePay,reza559,3,Kenapa notifikasi ShopeePay sering muncul padahal nggak dipakai? #cashback,2026-10-29,168,5.7.0,Terima kasih atas masukannya.
+rv_00561,OVO,yoga560,3,Saldo OVO kepotong padahal transaksi gagal. Tolong dicek!,2026-09-29,314,5.9.6,
+rv_00562,GoPay,intan561,3,"Baru install GoPay, masih coba-coba buat customer service. #cashless",15/09/2026,145,5.5.4,
+rv_00563,DANA,tono562,4,"DANA enak dipakai buat layanan pelanggan, prosesnya cepat dan nggak ada kendala.",28/10/2026,175,5.5.3,
+rv_00564,ShopeePay,hendra563,1,"ShopeePay error terus waktu promo, sudah coba ulang tetap gagal.",2026-10-02,263,5.4.9,
+rv_00565,LinkAja,nadia564,3,Kenapa notifikasi LinkAja sering muncul padahal nggak dipakai?,2026-09-11,259,5.4.7,
+rv_00566,LinkAja,maya565,2,"Aplikasi LinkAja force close setelah update, isi ulang jadi nggak bisa dipakai.",2026-11-10,107,5.1.7,
+rv_00567,GoPay,rizky566,3,Ada yang tahu cara ubah PIN GoPay? Mau coba biaya transfer besok.,2026-11-11,251,5.9.8,
+rv_00568,LinkAja,arif567,5,"Suka banget sama promo LinkAja, hemat buat pengembalian dana tiap minggu. #promo",2026-08-31,283,5.6.0,Terima kasih atas masukannya.
+rv_00569,OVO,sari568,3,Kenapa notifikasi OVO sering muncul padahal nggak dipakai?,2026-10-25,355,5.6.1,
+rv_00570,ShopeePay,fajar569,2,"ShopeePay error terus waktu dana kembali, sudah coba ulang tetap gagal. #promo",13/09/2026,405,5.6.0,
+rv_00571,DANA,putri570,4,"DANA jadi andalan buat bayar-bayar, voucher nggak pernah gagal.",10/11/2026,240,5.5.1,
+rv_00572,DANA,dinda571,1,"Akun DANA saya tiba-tiba terkunci, verifikasi layanan pelanggan berbelit.",2026-11-01,339,5.2.2,
+rv_00573,GoPay,reza572,4,"Keamanan GoPay bagus, ada OTP tiap transaksi besar. Aman rasanya. #ewallet",2026-10-15,13,5.6.6,
+rv_00574,ShopeePay,dinda573,1,"Aplikasi ShopeePay force close setelah update, cashback jadi nggak bisa dipakai. #tipstransaksi #gopay",2026-10-29,361,5.6.6,
+rv_00575,ShopeePay,rizky574,3,Update ShopeePay versi terbaru ukurannya lumayan besar. #dana,2026-09-02,134,5.7.0,
+rv_00576,OVO,reza575,3,"Refund OVO lama banget, sudah seminggu dana belum kembali.",12/11/2026,94,5.3.0,
+rv_00577,DANA,maya576,4,"DANA jadi andalan buat bayar-bayar, promo nggak pernah gagal.",16/09/2026,34,5.6.1,
+rv_00578,GoPay,hendra577,3,Harga GoPay sama aja ya dibanding yang lain? #dana,2026-09-15,58,5.7.2,Terima kasih atas masukannya.
+rv_00579,LinkAja,fajar578,3,"CS LinkAja susah dihubungi, keluhan soal app nggak dijawab.",2026-10-25,400,5.3.1,
+rv_00580,DANA,nadia579,1,"Refund DANA lama banget, sudah seminggu dana belum kembali. #cashless #digitalpayment",10/09/2026,227,5.5.2,
+rv_00581,GoPay,rizky580,1,Saldo GoPay kepotong padahal transaksi gagal. Tolong dicek!,2026-09-05,204,5.4.2,
+rv_00582,LinkAja,intan581,3,Update LinkAja versi terbaru ukurannya lumayan besar. #fintech,22/09/2026,165,5.3.4,
+rv_00583,GoPay,yoga582,2,"Aplikasi GoPay force close setelah update, keamanan jadi nggak bisa dipakai. #digitalpayment #gopay",16/09/2026,238,5.5.7,
+rv_00584,LinkAja,intan583,4,"Aplikasi LinkAja makin ringan setelah update, cs jadi lancar. #dana #digitalpayment",03/11/2026,263,5.9.9,
+rv_00585,OVO,reza584,4,"OVO enak dipakai buat customer service, prosesnya cepat dan nggak ada kendala.",2026-10-27,368,5.2.6,
+rv_00586,ShopeePay,tono585,5,"ShopeePay jadi andalan buat bayar-bayar, transaksi nggak pernah gagal. #cashless #gopay",2026-09-06,103,5.2.6,
+rv_00587,ShopeePay,sari586,4,"CS ShopeePay responsif, laporan saya soal promo langsung ditindaklanjuti.",2026-10-28,121,5.6.4,
+rv_00588,ShopeePay,rizky587,3,"Biaya admin ShopeePay naik terus, jadi malas dipakai buat transaksi.",2026-11-12,359,5.2.7,
+rv_00589,LinkAja,bagas588,3,Ada yang tahu cara ubah PIN LinkAja? Mau coba akun terkunci besok. #dana,2026-11-07,29,5.5.3,
+rv_00590,LinkAja,sari589,2,"Akun LinkAja saya tiba-tiba terkunci, verifikasi diskon berbelit.",2026-11-04,34,5.2.0,Terima kasih atas masukannya.
+rv_00591,LinkAja,arif590,3,"LinkAja error terus waktu transaksi, sudah coba ulang tetap gagal.",29/09/2026,6,5.6.0,
+rv_00592,DANA,reza591,1,"CS DANA susah dihubungi, keluhan soal admin nggak dijawab.",04/11/2026,88,5.8.5,Terima kasih atas masukannya.
+rv_00593,LinkAja,bagas592,2,Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek!,2026-09-18,389,5.3.5,
+rv_00594,LinkAja,tono593,4,"Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap! #gopay",08/10/2026,402,5.6.1,Terima kasih atas masukannya.
+rv_00595,OVO,tono594,3,Info dong promo OVO bulan ini apa saja.,2026-09-25,401,5.8.6,
+rv_00596,ShopeePay,yoga595,5,"ShopeePay jadi andalan buat bayar-bayar, scan qr nggak pernah gagal.",2026-11-09,152,5.7.8,
+rv_00597,DANA,maya596,3,"CS DANA susah dihubungi, keluhan soal cs nggak dijawab.",24/09/2026,23,5.6.7,
+rv_00598,DANA,maya597,2,"Promo DANA menipu, cashback yang dijanjikan nggak masuk. #gopay #tipstransaksi",2026-10-27,302,5.2.1,Terima kasih atas masukannya.
+rv_00599,GoPay,intan598,5,"Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap!",2026-09-21,283,5.6.9,
+rv_00600,OVO,lia599,5,"Keamanan OVO bagus, ada OTP tiap transaksi besar. Aman rasanya. #cashless",2026-10-10,272,5.1.0,Terima kasih atas masukannya.
+rv_00013,GoPay,maya012,3,"Baru install GoPay, masih coba-coba buat refund. #cashless",31/08/2026,272,5.5.5,Terima kasih atas masukannya.
+rv_00251,OVO,maya250,4,"OVO jadi andalan buat bayar-bayar, scan qr nggak pernah gagal.",2026-11-08,142,5.3.3,

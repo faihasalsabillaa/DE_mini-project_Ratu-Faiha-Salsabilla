@@ -1,0 +1,52 @@
+=== THREAD: Cara top up DANA yang benar ===
+[OP] nadia000 | 2026-11-11 20:00 | DANA
+Baru install DANA, masih coba-coba buat transaksi.
+--- REPLY 1 ---
+[USER] fajar000 | 2026-11-13 11:00
+Aplikasi DANA makin ringan setelah update, akun terkunci jadi lancar.
+--- REPLY 2 ---
+[USER] fajar001 | 2026-11-13 01:00
+CS DANA susah dihubungi, keluhan soal scan qr nggak dijawab.
+--- REPLY 3 ---
+[USER] arif002 | 2026-11-14 13:00
+Saldo DANA kepotong padahal transaksi gagal. Tolong dicek!
+--- REPLY 4 ---
+[USER] tono003 | 2026-11-13 15:00
+Refund DANA lama banget, sudah seminggu dana belum kembali. #promo
+
+=== THREAD: Diskusi promo OVO ===
+[OP] maya001 | 2026-11-11 20:00 | OVO
+Aplikasi OVO makin ringan setelah update, cancel jadi lancar.
+--- REPLY 1 ---
+[USER] lia010 | 2026-11-14 18:00
+Kenapa notifikasi OVO sering muncul padahal nggak dipakai?
+--- REPLY 2 ---
+[USER] arif011 | 2026-11-14 08:00
+Aplikasi OVO makin ringan setelah update, app jadi lancar.
+--- REPLY 3 ---
+[USER] fajar012 | 2026-11-14 04:00
+Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap!
+--- REPLY 4 ---
+[USER] intan013 | 2026-11-13 11:00
+Promo OVO menipu, cashback yang dijanjikan nggak masuk.
+--- REPLY 5 ---
+[USER] arif014 | 2026-11-13 23:00
+Akun OVO saya tiba-tiba terkunci, verifikasi fraud berbelit.
+
+=== THREAD: Keluhan LinkAja error ===
+[OP] bagas002 | 2026-11-12 20:00 | LinkAja
+Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek! #linkaja #cashback
+--- REPLY 1 ---
+[USER] tono020 | 2026-11-15 02:00
+Aplikasi LinkAja force close setelah update, topup jadi nggak bisa dipakai. #cashback
+--- REPLY 2 ---
+[USER] lia021 | 2026-11-14 03:00
+Biaya admin LinkAja naik terus, jadi malas dipakai buat topup. #fintech
+--- REPLY 3 ---
+[USER] fajar022 | 2026-11-15 09:00
+CS LinkAja susah dihubungi, keluhan soal topup nggak dijawab.
+--- REPLY 4 ---
+[USER] intan023 | 2026-11-15 12:00
+LinkAja error terus waktu force close, sudah coba ulang tetap gagal. #ewallet
+
+==== ARSIP FORUM ====

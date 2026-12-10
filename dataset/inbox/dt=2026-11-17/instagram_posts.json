@@ -1,0 +1,701 @@
+[
+ {
+  "id": "ig_2026-11-17_09300",
+  "shortcode": "IG_2026-11-171000",
+  "crawled_at": "2026-11-13T16:31:00+07:00",
+  "user": {
+   "pk": 123416,
+   "username": "bagas001",
+   "full_name": "User 1",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Baru install OVO, masih coba-coba buat layanan pelanggan. #linkaja #shopeepay",
+   "hashtags": [
+    "linkaja",
+    "shopeepay"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 867,
+   "comment_count": 4,
+   "video_duration": 15
+  },
+  "engagement": {
+   "likes": 4196,
+   "shares": 218,
+   "saves": 196
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": "OVO",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-17_09300_c01",
+    "user": {
+     "username": "nadia515",
+     "is_verified": false
+    },
+    "text": "OVO enak dipakai buat biaya admin, prosesnya cepat dan nggak ada kendala.",
+    "created_at": "2026-02-30T25:10:00+07:00",
+    "like_count": 40
+   },
+   {
+    "comment_id": "ig_2026-11-17_09300_c02",
+    "user": {
+     "username": "tono230",
+     "is_verified": false
+    },
+    "text": "Aplikasi OVO force close setelah update, diskon jadi nggak bisa dipakai.",
+    "created_at": "2026-11-11T17:52:00+07:00",
+    "like_count": 78
+   },
+   {
+    "comment_id": "ig_2026-11-17_09300_c03",
+    "user": {
+     "username": "intan263",
+     "is_verified": false
+    },
+    "text": "Akun OVO saya tiba-tiba terkunci, verifikasi akun terkunci berbelit.",
+    "created_at": "2026-11-14T08:47:00+07:00",
+    "like_count": 163
+   },
+   {
+    "comment_id": "ig_2026-11-17_09300_c04",
+    "user": {
+     "username": "tono104",
+     "is_verified": false
+    },
+    "text": "CS OVO susah dihubungi, keluhan soal pembayaran nggak dijawab.",
+    "created_at": "2026-11-13T16:35:00+07:00",
+    "like_count": 215
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-17_09301",
+  "shortcode": "IG_2026-11-171001",
+  "crawled_at": "2026-11-13T13:37:00+07:00",
+  "user": {
+   "pk": 723564,
+   "username": "putri002",
+   "full_name": "User 2",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Kenapa notifikasi OVO sering muncul padahal nggak dipakai? #dompetdigital #shopeepay",
+   "hashtags": [
+    "dompetdigital",
+    "shopeepay"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "carousel",
+   "like_count": 470,
+   "comment_count": 0,
+   "video_duration": null
+  },
+  "engagement": {
+   "likes": 1987,
+   "shares": 235,
+   "saves": 69
+  },
+  "location": {
+   "name": "Bandung"
+  },
+  "brand_hint": "OVO",
+  "comments_data": []
+ },
+ {
+  "id": "ig_2026-11-17_09302",
+  "shortcode": "IG_2026-11-171002",
+  "crawled_at": "2026-11-14T10:52:00+07:00",
+  "user": {
+   "pk": 129116,
+   "username": "fajar003",
+   "full_name": "User 3",
+   "is_business": true
+  },
+  "content": {
+   "caption": "Baru install OVO, masih coba-coba buat diskon. #promo #ovo",
+   "hashtags": [
+    "promo",
+    "ovo"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 2035,
+   "comment_count": 1,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 1675,
+   "shares": 27,
+   "saves": 200
+  },
+  "location": {
+   "name": "Jakarta"
+  },
+  "brand_hint": "OVO",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-17_09302_c01",
+    "user": {
+     "username": "sari842",
+     "is_verified": false
+    },
+    "text": "Kenapa notifikasi OVO sering muncul padahal nggak dipakai? #dompetdigital",
+    "created_at": "2026-11-14T19:23:00+07:00",
+    "like_count": 214
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-17_09303",
+  "shortcode": "IG_2026-11-171003",
+  "crawled_at": "2026-11-12T12:51:00+07:00",
+  "user": {
+   "pk": 520978,
+   "username": "yoga004",
+   "full_name": "User 4",
+   "is_business": true
+  },
+  "content": {
+   "caption": "Harga OVO sama aja ya dibanding yang lain? #tipstransaksi #dana",
+   "hashtags": [
+    "tipstransaksi",
+    "dana"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 5123,
+   "comment_count": 2,
+   "video_duration": 30
+  },
+  "engagement": {
+   "likes": 877,
+   "shares": 138,
+   "saves": 156
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": null,
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-17_09303_c01",
+    "user": {
+     "username": "fajar853",
+     "is_verified": false
+    },
+    "text": "Refund OVO lama banget, sudah seminggu dana belum kembali. #dompetdigital #digitalpayment",
+    "created_at": "2026-11-12T10:12:00+07:00",
+    "like_count": 159
+   },
+   {
+    "comment_id": "ig_2026-11-17_09303_c02",
+    "user": {
+     "username": "yoga088",
+     "is_verified": false
+    },
+    "text": "Promo OVO menipu, cashback yang dijanjikan nggak masuk.",
+    "created_at": "2026-11-12T15:47:00+07:00",
+    "like_count": 112
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-17_09304",
+  "shortcode": "IG_2026-11-171004",
+  "crawled_at": "2026-11-13T20:41:00+07:00",
+  "user": {
+   "pk": 547886,
+   "username": "bagas005",
+   "full_name": "User 5",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Suka banget sama promo OVO, hemat buat app tiap minggu.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 3566,
+   "comment_count": 3,
+   "video_duration": null
+  },
+  "engagement": {
+   "likes": 4363,
+   "shares": 261,
+   "saves": 34
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "OVO",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-17_09304_c01",
+    "user": {
+     "username": "hendra342",
+     "is_verified": false
+    },
+    "text": "Kenapa notifikasi OVO sering muncul padahal nggak dipakai?",
+    "created_at": "2026-11-14T15:59:00+07:00",
+    "like_count": 237
+   },
+   {
+    "comment_id": "ig_2026-11-17_09304_c02",
+    "user": {
+     "username": "putri521",
+     "is_verified": false
+    },
+    "text": "OVO jadi andalan buat bayar-bayar, potongan nggak pernah gagal.",
+    "created_at": "2026-11-11T08:47:00+07:00",
+    "like_count": 92
+   },
+   {
+    "comment_id": "ig_2026-11-17_09304_c03",
+    "user": {
+     "username": "bagas495",
+     "is_verified": false
+    },
+    "text": "Harga OVO sama aja ya dibanding yang lain? #dana #digitalpayment",
+    "created_at": "2026-11-12T11:36:00+07:00",
+    "like_count": 67
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-17_09305",
+  "shortcode": "IG_2026-11-171005",
+  "crawled_at": "2026-11-12T16:51:00+07:00",
+  "user": {
+   "pk": 582270,
+   "username": "yoga006",
+   "full_name": "User 6",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Suka banget sama promo ShopeePay, hemat buat cancel tiap minggu.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 1993,
+   "comment_count": 5,
+   "video_duration": 58,
+   "reels_play_count": 46816
+  },
+  "engagement": {
+   "likes": 4095,
+   "shares": 302,
+   "saves": 67
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "ShopeePay",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-17_09305_c01",
+    "user": {
+     "username": "bagas887",
+     "is_verified": false
+    },
+    "text": "Saldo ShopeePay kepotong padahal transaksi gagal. Tolong dicek!",
+    "created_at": "2026-11-11T20:23:00+07:00",
+    "like_count": 25
+   },
+   {
+    "comment_id": "ig_2026-11-17_09305_c02",
+    "user": {
+     "username": "bagas370",
+     "is_verified": false
+    },
+    "text": "Aplikasi ShopeePay makin ringan setelah update, refund jadi lancar. #digitalpayment",
+    "created_at": "2026-11-12T09:48:00+07:00",
+    "like_count": 154
+   },
+   {
+    "comment_id": "ig_2026-11-17_09305_c03",
+    "user": {
+     "username": "reza863",
+     "is_verified": false
+    },
+    "text": "Keamanan ShopeePay bagus, ada OTP tiap transaksi besar. Aman rasanya. #ewallet",
+    "created_at": "2026-11-11T20:32:00+07:00",
+    "like_count": 144
+   },
+   {
+    "comment_id": "ig_2026-11-17_09305_c04",
+    "user": {
+     "username": "tono915",
+     "is_verified": false
+    },
+    "text": "Harga ShopeePay sama aja ya dibanding yang lain?",
+    "created_at": "2026-11-11T16:48:00+07:00",
+    "like_count": 31
+   },
+   {
+    "comment_id": "ig_2026-11-17_09305_c05",
+    "user": {
+     "username": "maya697",
+     "is_verified": false
+    },
+    "text": "Suka banget sama promo ShopeePay, hemat buat keamanan tiap minggu. #cashback",
+    "created_at": "2026-11-12T17:17:00+07:00",
+    "like_count": 162
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-17_09306",
+  "shortcode": "IG_2026-11-171006",
+  "crawled_at": "2026-11-13T09:10:00+07:00",
+  "user": {
+   "pk": 239663,
+   "username": "maya007",
+   "full_name": "User 7",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Saldo DANA kepotong padahal transaksi gagal. Tolong dicek!",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 4985,
+   "comment_count": 6,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 4743,
+   "shares": 95,
+   "saves": 20
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": "DANA",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-17_09306_c01",
+    "user": {
+     "username": "maya505",
+     "is_verified": false
+    },
+    "text": "CS DANA responsif, laporan saya soal topup langsung ditindaklanjuti.",
+    "created_at": "2026-11-13T13:14:00+07:00",
+    "like_count": 27
+   },
+   {
+    "comment_id": "ig_2026-11-17_09306_c02",
+    "user": {
+     "username": "intan219",
+     "is_verified": false
+    },
+    "text": "Kenapa notifikasi DANA sering muncul padahal nggak dipakai? #ewallet",
+    "created_at": "2026-11-11T10:02:00+07:00",
+    "like_count": 33
+   },
+   {
+    "comment_id": "ig_2026-11-17_09306_c03",
+    "user": {
+     "username": "maya278",
+     "is_verified": true
+    },
+    "text": "Keamanan DANA bagus, ada OTP tiap transaksi besar. Aman rasanya.",
+    "created_at": "2026-11-12T20:43:00+07:00",
+    "like_count": 186
+   },
+   {
+    "comment_id": "ig_2026-11-17_09306_c04",
+    "user": {
+     "username": "putri082",
+     "is_verified": false
+    },
+    "text": "Biaya admin DANA naik terus, jadi malas dipakai buat pin. #promo #shopeepay",
+    "created_at": "2026-11-12T20:52:00+07:00",
+    "like_count": 181
+   },
+   {
+    "comment_id": "ig_2026-11-17_09306_c05",
+    "user": {
+     "username": "intan347",
+     "is_verified": false
+    },
+    "text": "Aplikasi DANA makin ringan setelah update, pengembalian dana jadi lancar.",
+    "created_at": "2026-11-13T13:11:00+07:00",
+    "like_count": 238
+   },
+   {
+    "comment_id": "ig_2026-11-17_09306_c06",
+    "user": {
+     "username": "bagas716",
+     "is_verified": false
+    },
+    "text": "Aplikasi DANA force close setelah update, akun terkunci jadi nggak bisa dipakai. #gopay",
+    "created_at": "2026-11-13T10:04:00+07:00",
+    "like_count": 116
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-17_09307",
+  "shortcode": "IG_2026-11-171007",
+  "crawled_at": "2026-11-12T17:03:00+07:00",
+  "user": {
+   "pk": 758539,
+   "username": "reza008",
+   "full_name": "User 8",
+   "is_business": false
+  },
+  "content": {
+   "caption": "GoPay jadi andalan buat bayar-bayar, cancel nggak pernah gagal.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 4280,
+   "comment_count": 0,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 4668,
+   "shares": 195,
+   "saves": 202
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": "GoPay",
+  "comments_data": []
+ },
+ {
+  "id": "ig_2026-11-17_09308",
+  "shortcode": "IG_2026-11-171008",
+  "crawled_at": "2026-11-13T17:31:00+07:00",
+  "user": {
+   "pk": 571116,
+   "username": "lia009",
+   "full_name": "User 9",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Baru install ShopeePay, masih coba-coba buat isi saldo. #gopay",
+   "hashtags": [
+    "gopay"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 868,
+   "comment_count": 1,
+   "video_duration": 15
+  },
+  "engagement": {
+   "likes": 1584,
+   "shares": 140,
+   "saves": 21
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": "ShopeePay",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-17_09308_c01",
+    "user": {
+     "username": "tono682",
+     "is_verified": false
+    },
+    "text": "CS ShopeePay susah dihubungi, keluhan soal scan qr nggak dijawab. #promo #cashless",
+    "created_at": "2026-11-12T20:30:00+07:00",
+    "like_count": 159
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-17_09309",
+  "shortcode": "IG_2026-11-171009",
+  "crawled_at": "2026-11-13T14:26:00+07:00",
+  "user": {
+   "pk": 850971,
+   "username": "rizky010",
+   "full_name": "User 10",
+   "is_business": true
+  },
+  "content": {
+   "caption": "Saldo GoPay kepotong padahal transaksi gagal. Tolong dicek!",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 3872,
+   "comment_count": 0,
+   "video_duration": 15
+  },
+  "engagement": {
+   "likes": 4598,
+   "shares": 244,
+   "saves": 21
+  },
+  "location": {
+   "name": "Bandung"
+  },
+  "brand_hint": null,
+  "comments_data": []
+ },
+ {
+  "id": "ig_2026-11-17_09310",
+  "shortcode": "IG_2026-11-171010",
+  "crawled_at": "2026-11-13T17:47:00+07:00",
+  "user": {
+   "pk": 179048,
+   "username": "lia011",
+   "full_name": "User 11",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Suka banget sama promo GoPay, hemat buat layanan pelanggan tiap minggu.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 5115,
+   "comment_count": 0,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 946,
+   "shares": 235,
+   "saves": 92
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "GoPay",
+  "comments_data": []
+ },
+ {
+  "id": "ig_2026-11-17_09311",
+  "shortcode": "IG_2026-11-171011",
+  "crawled_at": "2026-11-12T19:31:00+07:00",
+  "user": {
+   "pk": 452552,
+   "username": "rizky012",
+   "full_name": "User 12",
+   "is_business": true
+  },
+  "content": {
+   "caption": "GoPay enak dipakai buat app, prosesnya cepat dan nggak ada kendala.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 2296,
+   "comment_count": 0,
+   "video_duration": null
+  },
+  "engagement": {
+   "likes": 201,
+   "shares": 24,
+   "saves": 113
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "GoPay",
+  "comments_data": []
+ },
+ {
+  "id": "ig_00046",
+  "shortcode": "IG1045",
+  "crawled_at": "2026-11-17T23:40:00+07:00",
+  "user": {
+   "pk": 857065,
+   "username": "maya046",
+   "full_name": "User 46",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Biaya admin ShopeePay naik terus, jadi malas dipakai buat pembayaran. #bayaronline",
+   "hashtags": [
+    "bayaronline"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 2464,
+   "comment_count": 3,
+   "video_duration": null
+  },
+  "location": {
+   "name": "Jakarta"
+  },
+  "brand_hint": "ShopeePay",
+  "comments_data": [
+   {
+    "comment_id": "ig_00046_c01",
+    "user": {
+     "username": "tono340",
+     "is_verified": false
+    },
+    "text": "Promo ShopeePay menipu, cashback yang dijanjikan nggak masuk.",
+    "created_at": "2026-11-13T19:44:00+07:00",
+    "like_count": 56
+   },
+   {
+    "comment_id": "ig_00046_c02",
+    "user": {
+     "username": "maya603",
+     "is_verified": false
+    },
+    "text": "ShopeePay jadi andalan buat bayar-bayar, versi baru nggak pernah gagal.",
+    "created_at": "2026-10-01T20:30:00+07:00",
+    "like_count": 26
+   },
+   {
+    "comment_id": "ig_00046_c03",
+    "user": {
+     "username": "sari320",
+     "is_verified": false
+    },
+    "text": "Ada yang tahu cara ubah PIN ShopeePay? Mau coba respon besok. #gopay",
+    "created_at": "2026-10-19T12:30:00+07:00",
+    "like_count": 89
+   }
+  ]
+ }
+]

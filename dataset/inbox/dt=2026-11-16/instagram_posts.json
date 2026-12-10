@@ -1,0 +1,728 @@
+[
+ {
+  "id": "ig_2026-11-16_09200",
+  "shortcode": "IG_2026-11-161000",
+  "crawled_at": "2026-11-13T12:25:00+07:00",
+  "user": {
+   "pk": 767189,
+   "username": "nadia001",
+   "full_name": "User 1",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Promo GoPay menipu, cashback yang dijanjikan nggak masuk. #ewallet",
+   "hashtags": [
+    "ewallet"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 519,
+   "comment_count": 0,
+   "video_duration": 15
+  },
+  "engagement": {
+   "likes": 2326,
+   "shares": 230,
+   "saves": 133
+  },
+  "location": {
+   "name": "Jakarta"
+  },
+  "brand_hint": "GoPay",
+  "comments_data": []
+ },
+ {
+  "id": "ig_2026-11-16_09201",
+  "shortcode": "IG_2026-11-161001",
+  "crawled_at": "2026-11-11T16:43:00+07:00",
+  "user": {
+   "pk": 989431,
+   "username": "rizky002",
+   "full_name": "User 2",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Aplikasi ShopeePay makin ringan setelah update, biaya transfer jadi lancar.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 4582,
+   "comment_count": 1,
+   "video_duration": 15
+  },
+  "engagement": {
+   "likes": 1368,
+   "shares": 253,
+   "saves": 153
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "ShopeePay",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09201_c01",
+    "user": {
+     "username": "fajar785",
+     "is_verified": false
+    },
+    "text": "Top up ShopeePay cuma butuh beberapa detik, saldo langsung masuk. Mantap! #cashback",
+    "created_at": "2026-02-30T25:10:00+07:00",
+    "like_count": 186
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09202",
+  "shortcode": "IG_2026-11-161002",
+  "crawled_at": "2026-11-12T15:09:00+07:00",
+  "user": {
+   "pk": 558397,
+   "username": "fajar003",
+   "full_name": "User 3",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Akun ShopeePay saya tiba-tiba terkunci, verifikasi promo berbelit. #fintech #linkaja",
+   "hashtags": [
+    "fintech",
+    "linkaja"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 1610,
+   "comment_count": 1,
+   "video_duration": 30
+  },
+  "engagement": {
+   "likes": null,
+   "shares": 78,
+   "saves": 160
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "ShopeePay",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09202_c01",
+    "user": {
+     "username": "tono223",
+     "is_verified": false
+    },
+    "text": "Biaya admin ShopeePay naik terus, jadi malas dipakai buat respon. #ovo #linkaja",
+    "created_at": "2026-11-12T17:55:00+07:00",
+    "like_count": 207
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09203",
+  "shortcode": "IG_2026-11-161003",
+  "crawled_at": "2026-11-13T18:31:00+07:00",
+  "user": {
+   "pk": 138190,
+   "username": "sari004",
+   "full_name": "User 4",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Baru install LinkAja, masih coba-coba buat scan qr. #ovo #digitalpayment",
+   "hashtags": [
+    "ovo",
+    "digitalpayment"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "carousel",
+   "like_count": 3563,
+   "comment_count": 6,
+   "video_duration": 30
+  },
+  "engagement": {
+   "likes": 2063,
+   "shares": 129,
+   "saves": 45
+  },
+  "location": {
+   "name": "Jakarta"
+  },
+  "brand_hint": "LinkAja",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09203_c01",
+    "user": {
+     "username": "tono591",
+     "is_verified": false
+    },
+    "text": "Refund LinkAja lama banget, sudah seminggu dana belum kembali.",
+    "created_at": "2026-11-13T10:11:00+07:00",
+    "like_count": 166
+   },
+   {
+    "comment_id": "ig_2026-11-16_09203_c02",
+    "user": {
+     "username": "dinda479",
+     "is_verified": false
+    },
+    "text": "LinkAja jadi andalan buat bayar-bayar, dana kembali nggak pernah gagal. #promo",
+    "created_at": "2026-11-12T20:36:00+07:00",
+    "like_count": 172
+   },
+   {
+    "comment_id": "ig_2026-11-16_09203_c03",
+    "user": {
+     "username": "hendra724",
+     "is_verified": false
+    },
+    "text": "Akun LinkAja saya tiba-tiba terkunci, verifikasi topup berbelit.",
+    "created_at": "2026-11-12T13:28:00+07:00",
+    "like_count": 62
+   },
+   {
+    "comment_id": "ig_2026-11-16_09203_c04",
+    "user": {
+     "username": "tono703",
+     "is_verified": false
+    },
+    "text": "Saldo LinkAja kepotong padahal transaksi gagal. Tolong dicek!",
+    "created_at": "2026-11-12T10:11:00+07:00",
+    "like_count": 115
+   },
+   {
+    "comment_id": "ig_2026-11-16_09203_c05",
+    "user": {
+     "username": "reza576",
+     "is_verified": true
+    },
+    "text": "Baru install LinkAja, masih coba-coba buat pin.",
+    "created_at": "2026-11-12T15:56:00+07:00",
+    "like_count": 217
+   },
+   {
+    "comment_id": "ig_2026-11-16_09203_c06",
+    "user": {
+     "username": "reza268",
+     "is_verified": false
+    },
+    "text": "Akun LinkAja saya tiba-tiba terkunci, verifikasi cancel berbelit.",
+    "created_at": "2026-11-12T17:34:00+07:00",
+    "like_count": 234
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09204",
+  "shortcode": "IG_2026-11-161004",
+  "crawled_at": "2026-11-13T17:25:00+07:00",
+  "user": {
+   "pk": 200441,
+   "username": "rizky005",
+   "full_name": "User 5",
+   "is_business": false
+  },
+  "content": {
+   "caption": "OVO jadi andalan buat bayar-bayar, isi ulang nggak pernah gagal.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 4145,
+   "comment_count": 3,
+   "video_duration": null
+  },
+  "engagement": {
+   "likes": 4027,
+   "shares": 22,
+   "saves": 9
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": "OVO",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09204_c01",
+    "user": {
+     "username": "intan095",
+     "is_verified": false
+    },
+    "text": "Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap!",
+    "created_at": "2026-11-12T10:18:00+07:00",
+    "like_count": 5
+   },
+   {
+    "comment_id": "ig_2026-11-16_09204_c02",
+    "user": {
+     "username": "rizky328",
+     "is_verified": false
+    },
+    "text": "Top up OVO cuma butuh beberapa detik, saldo langsung masuk. Mantap! #digitalpayment #shopeepay",
+    "created_at": "2026-11-12T17:02:00+07:00",
+    "like_count": 47
+   },
+   {
+    "comment_id": "ig_2026-11-16_09204_c03",
+    "user": {
+     "username": "arif210",
+     "is_verified": false
+    },
+    "text": "Baru install OVO, masih coba-coba buat cancel.",
+    "created_at": "2026-11-14T08:43:00+07:00",
+    "like_count": 32
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09205",
+  "shortcode": "IG_2026-11-161005",
+  "crawled_at": "2026-11-14T18:34:00+07:00",
+  "user": {
+   "pk": 545629,
+   "username": "fajar006",
+   "full_name": "User 6",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Aplikasi LinkAja makin ringan setelah update, isi saldo jadi lancar.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 1442,
+   "comment_count": 4,
+   "video_duration": 15,
+   "reels_play_count": 17865
+  },
+  "engagement": {
+   "likes": 713,
+   "shares": 211,
+   "saves": 91
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": "LinkAja",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09205_c01",
+    "user": {
+     "username": "arif721",
+     "is_verified": false
+    },
+    "text": "Cashback LinkAja lumayan banget bulan ini, jadi sering dipakai buat promo.",
+    "created_at": "2026-11-11T19:53:00+07:00",
+    "like_count": 205
+   },
+   {
+    "comment_id": "ig_2026-11-16_09205_c02",
+    "user": {
+     "username": "nadia496",
+     "is_verified": false
+    },
+    "text": "CS LinkAja responsif, laporan saya soal customer service langsung ditindaklanjuti. #bayaronline",
+    "created_at": "2026-11-12T19:46:00+07:00",
+    "like_count": 10
+   },
+   {
+    "comment_id": "ig_2026-11-16_09205_c03",
+    "user": {
+     "username": "putri144",
+     "is_verified": false
+    },
+    "text": "Cashback LinkAja lumayan banget bulan ini, jadi sering dipakai buat keamanan.",
+    "created_at": "2026-11-11T16:39:00+07:00",
+    "like_count": 205
+   },
+   {
+    "comment_id": "ig_2026-11-16_09205_c04",
+    "user": {
+     "username": "dinda291",
+     "is_verified": false
+    },
+    "text": "LinkAja jadi andalan buat bayar-bayar, versi baru nggak pernah gagal. #cashless",
+    "created_at": "2026-11-13T13:42:00+07:00",
+    "like_count": 63
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09206",
+  "shortcode": "IG_2026-11-161006",
+  "crawled_at": "2026-11-13T14:20:00+07:00",
+  "user": {
+   "pk": 596049,
+   "username": "maya007",
+   "full_name": "User 7",
+   "is_business": true
+  },
+  "content": {
+   "caption": "Saldo ShopeePay kepotong padahal transaksi gagal. Tolong dicek! #dana #ewallet",
+   "hashtags": [
+    "dana",
+    "ewallet"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "carousel",
+   "like_count": 2577,
+   "comment_count": 0,
+   "video_duration": null
+  },
+  "engagement": {
+   "likes": null,
+   "shares": 182,
+   "saves": 191
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "ShopeePay",
+  "comments_data": []
+ },
+ {
+  "id": "ig_2026-11-16_09207",
+  "shortcode": "IG_2026-11-161007",
+  "crawled_at": "2026-11-13T19:16:00+07:00",
+  "user": {
+   "pk": 647933,
+   "username": "putri008",
+   "full_name": "User 8",
+   "is_business": false
+  },
+  "content": {
+   "caption": "GoPay jadi andalan buat bayar-bayar, fraud nggak pernah gagal.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "carousel",
+   "like_count": 4910,
+   "comment_count": 0,
+   "video_duration": 15
+  },
+  "engagement": {
+   "likes": 1978,
+   "shares": 186,
+   "saves": 204
+  },
+  "location": {
+   "name": "Bandung"
+  },
+  "brand_hint": "GoPay",
+  "comments_data": []
+ },
+ {
+  "id": "ig_2026-11-16_09208",
+  "shortcode": "IG_2026-11-161008",
+  "crawled_at": "2026-11-14T08:40:00+07:00",
+  "user": {
+   "pk": 203312,
+   "username": "rizky009",
+   "full_name": "User 9",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Saldo OVO kepotong padahal transaksi gagal. Tolong dicek! #cashback #linkaja",
+   "hashtags": [
+    "cashback",
+    "linkaja"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 2335,
+   "comment_count": 3,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 2035,
+   "shares": 114,
+   "saves": 106
+  },
+  "location": {
+   "name": "Bandung"
+  },
+  "brand_hint": "OVO",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09208_c01",
+    "user": {
+     "username": "bagas596",
+     "is_verified": false
+    },
+    "text": "OVO enak dipakai buat isi ulang, prosesnya cepat dan nggak ada kendala.",
+    "created_at": "2026-11-14T09:27:00+07:00",
+    "like_count": 58
+   },
+   {
+    "comment_id": "ig_2026-11-16_09208_c02",
+    "user": {
+     "username": "maya423",
+     "is_verified": false
+    },
+    "text": "Keamanan OVO bagus, ada OTP tiap transaksi besar. Aman rasanya.",
+    "created_at": "2026-11-12T10:01:00+07:00",
+    "like_count": 175
+   },
+   {
+    "comment_id": "ig_2026-11-16_09208_c03",
+    "user": {
+     "username": "putri312",
+     "is_verified": false
+    },
+    "text": "Refund OVO lama banget, sudah seminggu dana belum kembali.",
+    "created_at": "2026-11-14T15:15:00+07:00",
+    "like_count": 78
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09209",
+  "shortcode": "IG_2026-11-161009",
+  "crawled_at": "2026-11-13T17:02:00+07:00",
+  "user": {
+   "pk": 758071,
+   "username": "lia010",
+   "full_name": "User 10",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Saldo GoPay kepotong padahal transaksi gagal. Tolong dicek!",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "carousel",
+   "like_count": 763,
+   "comment_count": 2,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 4421,
+   "shares": 191,
+   "saves": 97
+  },
+  "location": {
+   "name": "Jakarta"
+  },
+  "brand_hint": "GoPay",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09209_c01",
+    "user": {
+     "username": "nadia952",
+     "is_verified": true
+    },
+    "text": "Aplikasi GoPay makin ringan setelah update, biaya admin jadi lancar. #promo #dana",
+    "created_at": "2026-11-13T19:10:00+07:00",
+    "like_count": 118
+   },
+   {
+    "comment_id": "ig_2026-11-16_09209_c02",
+    "user": {
+     "username": "maya350",
+     "is_verified": false
+    },
+    "text": "Top up GoPay cuma butuh beberapa detik, saldo langsung masuk. Mantap!",
+    "created_at": "2026-11-13T12:03:00+07:00",
+    "like_count": 174
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09210",
+  "shortcode": "IG_2026-11-161010",
+  "crawled_at": "2026-11-12T09:41:00+07:00",
+  "user": {
+   "pk": 145256,
+   "username": "fajar011",
+   "full_name": "User 11",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Top up LinkAja cuma butuh beberapa detik, saldo langsung masuk. Mantap!",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 5161,
+   "comment_count": 2,
+   "video_duration": 30
+  },
+  "engagement": {
+   "likes": 2912,
+   "shares": 76,
+   "saves": 189
+  },
+  "location": {
+   "name": "Surabaya"
+  },
+  "brand_hint": "LinkAja",
+  "comments_data": [
+   {
+    "comment_id": "ig_2026-11-16_09210_c01",
+    "user": {
+     "username": "sari703",
+     "is_verified": false
+    },
+    "text": "Biaya admin LinkAja naik terus, jadi malas dipakai buat aplikasi.",
+    "created_at": "2026-11-14T08:36:00+07:00",
+    "like_count": 155
+   },
+   {
+    "comment_id": "ig_2026-11-16_09210_c02",
+    "user": {
+     "username": "hendra217",
+     "is_verified": false
+    },
+    "text": "Biaya admin LinkAja naik terus, jadi malas dipakai buat app.",
+    "created_at": "2026-11-11T20:27:00+07:00",
+    "like_count": 154
+   }
+  ]
+ },
+ {
+  "id": "ig_2026-11-16_09211",
+  "shortcode": "IG_2026-11-161011",
+  "crawled_at": "2026-11-12T14:49:00+07:00",
+  "user": {
+   "pk": 112949,
+   "username": "nadia012",
+   "full_name": "User 12",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Promo DANA menipu, cashback yang dijanjikan nggak masuk.",
+   "hashtags": [],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "reel",
+   "like_count": 2629,
+   "comment_count": 0,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 1498,
+   "shares": 230,
+   "saves": 28
+  },
+  "location": {
+   "name": "Bandung"
+  },
+  "brand_hint": "DANA",
+  "comments_data": []
+ },
+ {
+  "id": "ig_00045",
+  "shortcode": "IG1044",
+  "crawled_at": "2026-11-16T23:40:00+07:00",
+  "user": {
+   "pk": 417543,
+   "username": "dinda045",
+   "full_name": "User 45",
+   "is_business": false
+  },
+  "content": {
+   "caption": "Promo LinkAja menipu, cashback yang dijanjikan nggak masuk. #fintech #digitalpayment",
+   "hashtags": [
+    "fintech",
+    "digitalpayment"
+   ],
+   "mentions": [],
+   "language": "id"
+  },
+  "media": {
+   "type": "image",
+   "like_count": 3471,
+   "comment_count": 5,
+   "video_duration": 58
+  },
+  "engagement": {
+   "likes": 4903,
+   "shares": 245,
+   "saves": 149
+  },
+  "location": {
+   "name": null
+  },
+  "brand_hint": "LinkAja",
+  "comments_data": [
+   {
+    "comment_id": "ig_00045_c01",
+    "user": {
+     "username": "bagas370",
+     "is_verified": false
+    },
+    "text": "Aplikasi LinkAja makin ringan setelah update, refund jadi lancar. #tipstransaksi #dompetdigital",
+    "created_at": "2026-09-12T11:21:00+07:00",
+    "like_count": 50
+   },
+   {
+    "comment_id": "ig_00045_c02",
+    "user": {
+     "username": "lia341",
+     "is_verified": false
+    },
+    "text": "LinkAja enak dipakai buat biaya admin, prosesnya cepat dan nggak ada kendala.",
+    "created_at": "2026-10-03T13:39:00+07:00",
+    "like_count": 110
+   },
+   {
+    "comment_id": "ig_00045_c03",
+    "user": {
+     "username": "fajar182",
+     "is_verified": false
+    },
+    "text": "CS LinkAja responsif, laporan saya soal dana kembali langsung ditindaklanjuti.",
+    "created_at": "2026-10-08T09:16:00+07:00",
+    "like_count": 162
+   },
+   {
+    "comment_id": "ig_00045_c04",
+    "user": {
+     "username": "sari403",
+     "is_verified": false
+    },
+    "text": "Aplikasi LinkAja makin ringan setelah update, admin jadi lancar.",
+    "created_at": "2026-09-03T17:23:00+07:00",
+    "like_count": 139
+   },
+   {
+    "comment_id": "ig_00045_c05",
+    "user": {
+     "username": "nadia215",
+     "is_verified": false
+    },
+    "text": "Baru install LinkAja, masih coba-coba buat refund.",
+    "created_at": "2026-11-06T08:10:00+07:00",
+    "like_count": 104
+   }
+  ]
+ }
+]
